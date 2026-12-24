@@ -50,6 +50,31 @@ p{margin:0;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
 </div>
 <small>Each column is one venue, in the same order in both rows. An empty stub means the answer was partial or not found. It doesn't mean wheelchair users aren't welcome: Philharmonie, Konzerthaus and Parkbühne Wuhlheide all sell wheelchair places. Round one, checked on 24 December 2026.</small>
 </div></header>
+<style>
+@media (prefers-reduced-motion:no-preference) and (scripting:enabled){
+.stub.on{transition:background-color .3s}.line.wait .stub.on{background:transparent}.line.wait .stub.on::after{border-color:var(--dark)}
+.b i u{transition:width .9s cubic-bezier(.2,.8,.2,1)}.bars.wait u{width:0!important}
+.flow li{transition:opacity .4s,transform .5s cubic-bezier(.3,1.5,.5,1)}.flow li.wait{opacity:0;transform:translateY(26px) scale(.94)}
+.guess{animation:pop .6s cubic-bezier(.3,1.4,.5,1)}@keyframes pop{from{transform:translateY(120%) rotate(5deg)}}
+}
+@media print{.guess{display:none}}
+.guess{position:fixed;z-index:5;right:max(20px,env(safe-area-inset-right));bottom:20px;width:min(390px,calc(100vw - 24px));max-height:calc(100vh - 40px);overflow:auto;background:var(--lilac);color:var(--dark);border:2px solid var(--dark);border-radius:8px;box-shadow:6px 6px 0 var(--dark);padding:18px 20px 20px}
+.guess[hidden],.guess [hidden]{display:none!important}.guess h2{font-size:25px;padding-right:44px}.guess p{margin-top:10px;font-size:16px}
+.guess .x{position:absolute;top:6px;right:6px;margin:0;width:44px;min-height:44px;padding:0;background:none;color:var(--dark);font-size:26px;line-height:1}
+.guess .opt{display:flex;gap:10px;margin-top:14px;padding-top:16px;border-top:2px dashed var(--dark)}.guess .opt button{flex:1;margin:0;font-size:22px;background:var(--dark);color:var(--lilac)}
+.guess .res button{margin-top:14px;background:var(--dark);color:var(--lilac)}.guess .res b{font-size:19px}
+.mini{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin-top:14px;padding-top:16px;border-top:2px dashed var(--dark)}.mini i{height:26px;border:2px solid var(--dark);border-radius:2px}.mini .on{background:var(--dark)}.mini .na{border-style:dotted}
+@media(max-width:600px){.guess{right:12px;bottom:12px;padding:14px 16px 16px}.guess h2{font-size:21px}}
+</style>
+<aside class="guess" id="guess" aria-label="Quick guess" hidden>
+<button class="x" type="button" id="gx" aria-label="Close">×</button>
+<h2>Take a guess: how many of the 20 say anything clear about strobe, noise or a quiet place?</h2>
+<div class="opt" id="gopt"><button type="button">3</button><button type="button">9</button><button type="button">15</button></div>
+<div class="res" id="gres" role="status"><div id="gin" hidden><div class="mini" id="gmini" aria-hidden="true"></div>
+<p><b id="gok">You got it, it's three.</b><b id="gno">It's only three.</b></p>
+<p>None of the three is about strobe. They offer sensory bags or sunflower lanyards. Two sites couldn't be fully read.</p>
+<button type="button" id="gsee">See all the answers</button></div></div>
+</aside>
 
 <style>
 .finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(28px,4vw,56px);margin-top:36px}
@@ -296,6 +321,28 @@ Promise.all([json('answers.json'),json('conflicts.json')]).then(([A,C])=>{
   const V=[...new Set(A.map(r=>r.v))],y=(v,q)=>A.find(r=>r.v===v&&r.q===q).a==='yes',rank=v=>(y(v,'A1')?0:2)+(y(v,'A1')===y(v,'A3')?0:1);
   V.sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b,'de'));data={A,C,V};draw();
 }).catch(()=>{failed=true;draw()});
+// Motion on scroll. Everything is visible without it, and it stays off for people who prefer less motion.
+{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
+const seen=(e,f,o={threshold:.35})=>{const io=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting)){io.disconnect();f()}},o);io.observe(e)};
+if(!calm){
+  // Ticket stubs are filled one by one
+  for(const id of['r1','r2']){const L=$(id);L.classList.add('wait');seen(L,async()=>{for(let i=0;!data&&!failed&&i<50;i++)await wait(100);[...L.children].forEach((c,i)=>c.style.transitionDelay=i*55+'ms');L.offsetWidth;L.classList.remove('wait')})}
+  // Bars grow, big numbers count up
+  $('bars').classList.add('wait');seen($('bars'),async()=>{for(let i=0;!data&&!failed&&i<50;i++)await wait(100);[...$('bars').children].forEach((b,i)=>b.querySelectorAll('u').forEach(u=>u.style.transitionDelay=i*60+'ms'));$('bars').offsetWidth;$('bars').classList.remove('wait')},{threshold:.12});
+  for(const e of document.querySelectorAll('.f strong,.ai strong')){const n=e.firstChild,to=+n.data;if(to>1)seen(e,()=>{const t0=performance.now(),step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/900));n.data=Math.round(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)},{threshold:.6})}
+  // Steps of the two processes pop up in order
+  for(const ol of document.querySelectorAll('.flow ol')){const S=[...ol.children];S.forEach(x=>x.classList.add('wait'));seen(ol,()=>S.forEach((x,i)=>setTimeout(()=>x.classList.remove('wait'),i*230)),{threshold:.2})}
+}
+// One small question, once, after the first screen. It leaves by itself further down.
+const g=$('guess');let done=false;const shut=()=>{done=true;g.hidden=true};
+$('gmini').append(...Array.from({length:20},(_,i)=>el('i',{className:i<3?'on':i>17?'na':''})));
+seen(document.querySelector('.finds'),()=>{if(!done)g.hidden=false},{threshold:.15});
+seen($('bars'),()=>{if($('gin').hidden)shut()},{threshold:.5});seen($('compare'),shut,{threshold:.05});
+$('gx').onclick=shut;addEventListener('keydown',e=>{if(e.key==='Escape'&&!g.hidden)shut()});
+$('gopt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const ok=b.textContent==='3';$('gok').hidden=!ok;$('gno').hidden=ok;$('gopt').hidden=true;$('gin').hidden=false};
+$('gsee').onclick=()=>{$('q').value='A7';showQ();shut();$('compare').scrollIntoView({behavior:calm?'auto':'smooth'});$('q').focus({preventScroll:true})};
+}
 $('copy').onclick=async e=>{let m='Copied';try{await navigator.clipboard.writeText($('tpl').innerText)}catch{m='Select the text above to copy it'}e.target.textContent=t(m);setTimeout(()=>e.target.textContent=t('Copy the text'),2500)};
 }
 </script>
