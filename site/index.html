@@ -240,7 +240,7 @@ footer{font-size:15px}
 </div></div></section>
 </main>
 <footer class="band ice"><div class="in"><p><b>Before the doors</b> is an independent project by Oguzhan Kalkar, Berlin. If you run one of these venues and something is wrong or has changed, write to <a href="mailto:kalkaroguzhan@gmail.com">kalkaroguzhan@gmail.com</a> and I'll correct it.</p>
-<p style="margin-top:14px">This page uses no cookies and no tracking. It is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. <a href="https://github.com/oguzhankalkar/before-the-doors">Data and method on GitHub</a></p></div></footer>
+<p style="margin-top:14px">This page uses no cookies and no tracking. It is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. <a href="https://github.com/oguzhankalkar/before-the-doors" target="_blank" rel="noopener">Data and method on GitHub</a></p></div></footer>
 
 <script>
 {
@@ -258,7 +258,7 @@ const fixed=[],W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 while(W.nextNode()){const n=W.currentNode,k=n.data.replace(/\s+/g,' ').trim();if(k&&!n.parentElement.closest('script,style,noscript'))fixed.push([n,k,/^\s/.test(n.data)?' ':'',/\s$/.test(n.data)?' ':''])}
 const labels=[...document.querySelectorAll('[aria-label]:not(#lang)')].map(e=>[e,e.getAttribute('aria-label')]);
 
-const link=(u,s,l)=>{const a=el('a',{textContent:t(s)});if(/^https:\/\//.test(u))a.href=u;a.setAttribute('aria-label',`${t(s)}: ${l}`);return a};
+const link=(u,s,l)=>{const a=el('a',{textContent:t(s)});if(/^https:\/\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener'}a.setAttribute('aria-label',`${t(s)}: ${l} (${t('opens in a new tab')})`);return a};
 const cnt=(R,k)=>R.filter(r=>r.a===k).length;
 const groups=(R,name)=>G.map(([k,s])=>{const S=R.filter(r=>r.a===k);if(!S.length)return'';return el('section',{className:'grp'},el('h3',{},el('span',{textContent:S.length}),t(s)),el('ul',{},...S.map(r=>el('li',{},el('b',{textContent:name(r)}),el('span',{textContent:t(r.n)}),link(r.u,'See the page',name(r))))))});
 const showQ=()=>{const R=data.A.filter(r=>r.q===$('q').value).sort((a,b)=>a.v.localeCompare(b.v,'de')),m=R.length-cnt(R,'could_not_check');
