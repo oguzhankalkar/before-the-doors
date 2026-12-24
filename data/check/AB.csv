@@ -1,0 +1,91 @@
+venue,question,old_answer,new_answer,url,note,how
+Columbiahalle,A1,yes,yes,https://columbiahalle.berlin/faq.html,"Calls the hall barrier-free, with entry through the courtyard. Steps are not mentioned.",retested
+Columbiahalle,A2,yes,yes,https://columbiahalle.berlin/faq.html,English and German FAQs both list an accessible toilet.,retested
+Columbiahalle,A3,not_found,partly,https://columbiahalle.berlin/fragen-antworten.html,German FAQ: platform place needs the matching ticket; ask the organiser. How to buy that ticket is not explained.,retested
+Columbiahalle,A4,not_found,not_found,https://columbiahalle.berlin/fragen-antworten.html,"Nothing on companions of disabled visitors in English or German FAQ, contact page or house rules.",retested
+Columbiahalle,A5,not_found,not_found,https://columbiahalle.berlin/faq.html,Nothing for deaf or hard of hearing visitors in either FAQ.,retested
+Columbiahalle,A6,partly,partly,https://columbiahalle.berlin/files/material/Downloads/Hausordnung_Columbiahalle_202605.pdf,German house rules only: guide dogs need prior agreement with venue and organiser.,retested
+Columbiahalle,A7,partly,not_found,https://columbiahalle.berlin/files/material/Downloads/Hausordnung_Columbiahalle_202605.pdf,"House rules recommend hearing protection, which alone does not count. Nothing on strobe or quiet space.",ruling
+Columbiahalle,A8,not_found,partly,https://columbiahalle.berlin/fragen-antworten.html,"German FAQ sends barrier-free area questions to the organiser, without an address. English FAQ omits this.",retested
+Columbiahalle,T1,yes,yes,https://columbiahalle.berlin/events.html,Crucchi Gang listing names promoter Loft Concerts and links to its shop. Detail page only shows presenter tipBerlin.,unchanged_not_retested
+Columbiahalle,T2,yes,yes,https://columbiahalle.berlin/faq.html,Refund comes from the place where you bought the ticket.,retested
+Columbiahalle,T3,yes,yes,https://columbiahalle.berlin/faq.html,Original ticket stays valid for the new date or venue.,retested
+Columbiahalle,R1,yes,yes,https://columbiahalle.berlin/faq.html,Backpacks and bags larger than A4 are not allowed at most events.,retested
+Columbiahalle,R2,yes,yes,https://columbiahalle.berlin/faq.html,No under-6s; 6-15 with an adult. House rules agree and allow 16-17 until midnight.,retested
+Columbiahalle,L1,yes,partly,https://columbiahalle.berlin/faq.html,"English FAQ covers entry, toilet, bags and age, but omits the German wheelchair ticket and access contact advice.",retested
+Columbiahalle,P1,partly,partly,https://columbiahalle.berlin/privacy-policy.html,"Names no outside service. Rules out sharing for contact enquiries only, not for all visitor data.",retested
+Huxleys Neue Welt,A1,yes,yes,https://huxleysneuewelt.de/en/accessibility/,"Lift to the concert hall, reached directly from the main entrance.",retested
+Huxleys Neue Welt,A2,yes,yes,https://huxleysneuewelt.de/en/accessibility/,Accessible toilet available; staff on site hand over the key.,retested
+Huxleys Neue Welt,A3,not_found,not_found,https://huxleysneuewelt.de/en/accessibility/,"Reserved area at the stage described, with no booking steps in English or German.",retested
+Huxleys Neue Welt,A4,yes,yes,https://huxleysneuewelt.de/en/accessibility/,"Companion free with B, H or BL mark on the disability ID.",retested
+Huxleys Neue Welt,A5,not_found,not_found,https://huxleysneuewelt.de/en/accessibility/,"Nothing for deaf or hard of hearing visitors in English, German or FAQ.",retested
+Huxleys Neue Welt,A6,partly,partly,https://huxleysneuewelt.de/en/accessibility/,Free companion with BL (blind) mark. Guide dogs not mentioned; house rules ban all animals.,retested
+Huxleys Neue Welt,A7,not_found,not_found,https://huxleysneuewelt.de/en/accessibility/,"Nothing on strobe, loudness or quiet space on access page, FAQ or house rules.",retested
+Huxleys Neue Welt,A8,not_found,not_found,https://huxleysneuewelt.de/en/contact/,"Four emails for general, booking, corporate and press matters; none linked to access. Read from a stored copy.",retested
+Huxleys Neue Welt,T1,yes,yes,https://huxleysneuewelt.de/en/event/2027-01-11-u-d-o,U.D.O. page shows Trinity Music as presenter and links to Eventim for tickets.,unchanged_not_retested
+Huxleys Neue Welt,T2,not_found,not_found,https://huxleysneuewelt.de/en/faq/,"Cancelled shows not covered in FAQ, information page or house rules.",retested
+Huxleys Neue Welt,T3,not_found,not_found,https://huxleysneuewelt.de/en/faq/,"Moved or postponed shows not covered in FAQ, information page or house rules.",retested
+Huxleys Neue Welt,R1,yes,yes,https://huxleysneuewelt.de/en/faq/,Bags up to A4 allowed; house rules say the same.,retested
+Huxleys Neue Welt,R2,yes,partly,https://huxleysneuewelt.de/en/faq/,FAQ requires an adult below 16; house rules only below 14. A visitor aged 14 or 15 must ask.,ruling
+Huxleys Neue Welt,L1,yes,yes,https://huxleysneuewelt.de/en/accessibility/,"Accessibility page, FAQ and house rules are in English. The information overview keeps some German lines.",retested
+Huxleys Neue Welt,P1,yes,partly,https://huxleysneuewelt.de/en/privacy-policy/,"Names six services, including Google Analytics and SoundCloud, but also mentions unnamed external parties.",ruling
+Tempodrom,A1,yes,yes,https://www.tempodrom.de/en/visitor_information/disabled-access/,Step-free into the building; guest areas reached without steps or by lift.,retested
+Tempodrom,A2,yes,yes,https://www.tempodrom.de/en/visitor_information/disabled-access/,Six accessible toilets in the Lower Circle; the lift goes there.,retested
+Tempodrom,A3,yes,partly,https://www.tempodrom.de/en/visitor_information/disabled-access/,"Sold separately by phone, but access page and FAQ give different hotline numbers.",ruling
+Tempodrom,A4,partly,partly,https://www.tempodrom.de/en/visitor_information/disabled-access/,Companion tickets are sold separately; no price or reduction given in English or German.,retested
+Tempodrom,A5,not_found,yes,https://www.tempodrom.de/site/assets/files/1070/kurzbericht_tempodrom_pa-14290-2025_de.pdf,"Linked German short report: no induction loop, information available in writing, lift emergency call confirmed by sound only.",retested
+Tempodrom,A6,yes,yes,https://www.tempodrom.de/site/assets/files/1070/kurzbericht_tempodrom_pa-14290-2025_de.pdf,"German short report covers signs, handrails and missing Braille. Access page explains guide dog tickets.",retested
+Tempodrom,A7,partly,not_found,https://www.tempodrom.de/site/assets/files/1074/house_rules_tempodrom_neu_mai_2023_englisch.pdf,"Only hearing protection advice, which alone does not count. Short report covers cognitive access, not strobe or quiet space.",ruling
+Tempodrom,A8,yes,yes,https://www.tempodrom.de/en/visitor_information/disabled-access/,Access page offers info@tempodrom.de for questions before a visit.,retested
+Tempodrom,T1,yes,yes,https://www.tempodrom.de/en/event/leonard_cohen_2027-02-09_20/,Leonard Cohen page names promoter MCT Agentur. Ticket seller itself not named on page.,unchanged_not_retested
+Tempodrom,T2,yes,yes,https://www.tempodrom.de/en/visitor_information/frequently-asked-questions/,Return tickets where bought; otherwise contact the promoter.,retested
+Tempodrom,T3,not_found,not_found,https://www.tempodrom.de/en/visitor_information/frequently-asked-questions/,Moved or postponed shows not covered in FAQ or house rules.,retested
+Tempodrom,R1,yes,yes,https://www.tempodrom.de/en/visitor_information/frequently-asked-questions/,Bags up to A4 allowed; limited storage near the entrance.,retested
+Tempodrom,R2,yes,yes,https://www.tempodrom.de/en/visitor_information/frequently-asked-questions/,Under 6 with parent; under 16 with adult and written consent; 16-17 until midnight. Promoters may be stricter.,retested
+Tempodrom,L1,yes,yes,https://www.tempodrom.de/en/visitor_information/disabled-access/,"Access page, FAQ and house rules are in English. The linked English short report could not be opened.",retested
+Tempodrom,P1,yes,partly,https://www.tempodrom.de/en/data-privacy/,"Names Hetzner, Google, Meta, LinkedIn, Spotify and others, but also mentions unnamed service providers.",ruling
+Festsaal Kreuzberg,A1,yes,yes,https://festsaal-kreuzberg.de/en/info/q-and-a/,All entrances described as barrier-free in both languages. Only the English FAQ mentions a ramp.,retested
+Festsaal Kreuzberg,A2,yes,yes,https://festsaal-kreuzberg.de/en/info/q-and-a/,English and German FAQs both list an accessible toilet.,retested
+Festsaal Kreuzberg,A3,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,German FAQ mentions a wheelchair platform; neither FAQ explains how to reserve a place.,retested
+Festsaal Kreuzberg,A4,yes,yes,https://festsaal-kreuzberg.de/de/info/faq/,German FAQ only: a companion enters free together with a wheelchair user; proof may be needed.,retested
+Festsaal Kreuzberg,A5,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,Nothing for deaf or hard of hearing visitors in the German FAQ.,retested
+Festsaal Kreuzberg,A6,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,Nothing for blind visitors in the German FAQ; dogs missing from both FAQs.,retested
+Festsaal Kreuzberg,A7,partly,not_found,https://festsaal-kreuzberg.de/en/info/q-and-a/,Loudness appears only as advice against bringing young children. Nothing on strobe or quiet space.,ruling
+Festsaal Kreuzberg,A8,not_found,not_found,https://festsaal-kreuzberg.de/en/info/,"Info page lists emails for general, ticket, booking and lost-property matters, none linked to access.",retested
+Festsaal Kreuzberg,T1,yes,yes,https://festsaal-kreuzberg.de/de/programm/dark-nights-29-01-2027,Dark Nights is named as presenter and the ticket link goes to its own shop.,unchanged_not_retested
+Festsaal Kreuzberg,T2,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,Neither FAQ nor the info page covers cancellations or refunds.,retested
+Festsaal Kreuzberg,T3,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,Neither FAQ nor the info page covers moved shows.,retested
+Festsaal Kreuzberg,R1,yes,yes,https://festsaal-kreuzberg.de/en/info/q-and-a/,"Bags go to the cloakroom. Suitcases only exceptionally, with written notice beforehand.",retested
+Festsaal Kreuzberg,R2,yes,yes,https://festsaal-kreuzberg.de/en/info/q-and-a/,Under-16s need a legal guardian; ages 16 to 18 only at events ending before midnight.,retested
+Festsaal Kreuzberg,L1,partly,partly,https://festsaal-kreuzberg.de/en/info/q-and-a/,"English FAQ covers entrances, toilet, bags and age, but omits the free companion rule and wheelchair platform.",retested
+Festsaal Kreuzberg,P1,yes,partly,https://festsaal-kreuzberg.de/en/privacy/,"Names Google, YouTube, Adobe, Matomo and WiredMinds, but also unnamed technical providers. Text in German.",ruling
+SO36,A1,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,Three steps at the main entrance. A Euro-key call button brings staff for the accessible entrance.,retested
+SO36,A2,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,"Accessible toilet inside, opened with a Euro key; door staff can lend one.",retested
+SO36,A3,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,Email at least a week ahead to request the raised platform. One event page asks for a wheelchair ticket.,retested
+SO36,A4,partly,partly,https://www.so36.com/produkte/99626-tickets-tzk-so36-berlin-am-28-12-2026,One event page: B-Ausweis holders without wheelchair bring a companion ticket-free. Unclear for wheelchair users.,retested
+SO36,A5,could_not_check,could_not_check,https://www.so36.com/barrierefreiheit,Accessibility page and FAQ would not open. Access PDFs that did open say nothing.,unchanged_not_retested
+SO36,A6,partly,partly,https://www.so36.com/uploads/so36/skin/asset/file/64846/SO36_Getting_There.pdf,"Directions cover tactile strip, acoustic crossing and obstacles outside. Nothing found on help inside.",retested
+SO36,A7,could_not_check,could_not_check,https://www.so36.com/barrierefreiheit,Accessibility page and FAQ would not open. PDFs and two event pages say nothing.,unchanged_not_retested
+SO36,A8,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,Access guide gives an email address for platform requests and questions.,retested
+SO36,T1,yes,yes,https://www.so36.com/produkte/99626-tickets-tzk-so36-berlin-am-28-12-2026,Names Loft Concerts as organiser; order questions go to Tickettoaster.,retested
+SO36,T2,could_not_check,could_not_check,https://www.so36.com/agb,Terms page and FAQ would not open. Two event pages say nothing about refunds.,unchanged_not_retested
+SO36,T3,could_not_check,could_not_check,https://www.so36.com/agb,Terms page and FAQ would not open. Two event pages say nothing about moved shows.,unchanged_not_retested
+SO36,R1,could_not_check,could_not_check,https://www.so36.com/hilfe-faq,"FAQ would not open. Home page, access PDF and two event pages do not mention bag rules.",unchanged_not_retested
+SO36,R2,could_not_check,could_not_check,https://www.so36.com/hilfe-faq,FAQ would not open. Home page and two event pages give no general age rule.,unchanged_not_retested
+SO36,L1,partly,partly,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,Two access PDFs are in English; the event page text on access is in German.,retested
+SO36,P1,could_not_check,could_not_check,https://www.so36.com/datenschutz,Privacy notice is linked from the home page but would not open.,unchanged_not_retested
+Astra Kulturhaus,A1,yes,yes,https://www.astra-berlin.de/pages/das-astra,Calls the building fully barrier-free. Entrance details are not described.,retested
+Astra Kulturhaus,A2,yes,yes,https://www.astra-berlin.de/pages/das-astra,Venue page lists an accessible toilet.,retested
+Astra Kulturhaus,A3,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,Wheelchair platform mentioned without booking steps; the advance registration concerns parking only.,retested
+Astra Kulturhaus,A4,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,"No rule for companions of disabled visitors on venue, contact or two event pages.",retested
+Astra Kulturhaus,A5,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,Venue page has nothing for deaf or hard of hearing visitors.,retested
+Astra Kulturhaus,A6,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,Venue page has nothing for blind or low-vision visitors.,retested
+Astra Kulturhaus,A7,partly,partly,https://www.astra-berlin.de/events/2027-01-23-bingo-loco,One event page warns of possible strobe and flashing lights. No general sensory information.,retested
+Astra Kulturhaus,A8,partly,partly,https://www.astra-berlin.de/events/2027-01-23-bingo-loco,One event page sends access questions to the venue; only the general email is listed.,retested
+Astra Kulturhaus,T1,yes,yes,https://www.astra-berlin.de/events/2027-01-24-happy-mondays,Ticket link goes to DICE and Crunch Tapes is named as presenter.,unchanged_not_retested
+Astra Kulturhaus,T2,partly,partly,https://www.astra-berlin.de/events/2027-05-30-k-pop-showdown---the-ultimate-tribute-show,One cancelled show: return tickets where bought. No general rule found.,retested
+Astra Kulturhaus,T3,partly,partly,https://www.astra-berlin.de/,One show moved from Huxleys keeps its tickets valid. No general rule found.,retested
+Astra Kulturhaus,R1,not_found,not_found,https://www.astra-berlin.de/pages/kontakt,"No bag rules on home, venue, contact or two event pages.",retested
+Astra Kulturhaus,R2,partly,partly,https://www.astra-berlin.de/pages/kontakt,Parties are 18+. For concerts the organiser decides.,retested
+Astra Kulturhaus,L1,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,Venue and contact pages are in German only. One event page has short English lines.,retested
+Astra Kulturhaus,P1,yes,partly,https://www.astra-berlin.de/pages/datenschutz,"Names Google services and YouTube, but also unnamed technical providers. Text in German.",ruling

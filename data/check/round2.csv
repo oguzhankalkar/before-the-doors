@@ -1,0 +1,26 @@
+venue,question,old_answer,new_answer,url,note,how
+Columbiahalle,T1,yes,yes,https://columbiahalle.berlin/events.html,Three listings each identify a promoter company; ticket links lead to Loft or Eventim.,retested
+Huxleys Neue Welt,T1,yes,yes,https://huxleysneuewelt.de/en/event/2027-01-11-u-d-o,Trinity Music is credited as presenter; the ticket link opens Eventim. No organiser label.,retested
+Tempodrom,T1,yes,yes,https://www.tempodrom.de/en/event/leonard_cohen_2027-02-09_20/,MCT Agentur is labelled promoter. The buy button stays on the venue site and no seller is identified.,retested
+Festsaal Kreuzberg,T1,yes,yes,https://festsaal-kreuzberg.de/de/programm/dark-nights-29-01-2027,"Dark Nights is credited as presenter, and tickets come from a shop on its own domain.",retested
+Astra Kulturhaus,T1,yes,yes,https://www.astra-berlin.de/events/2027-01-24-happy-mondays,Crunch Tapes is credited as presenter; the ticket link is labelled dice.fm.,retested
+Lido,T1,yes,yes,https://www.lido-berlin.de/events/2026-12-31-furiosa---queer-international-new-years-eve,Furiosa is credited as presenter; the ticket link is labelled rausgegangen.de.,retested
+Lido,T2,not_found,partly,https://www.lido-berlin.de/events/2027-01-29-reverend-hardy-hardon---the-church-of-elvis,The cancelled Reverend Hardy Hardon show sends buyers back to their ticket outlet. No general rule found.,retested
+Metropol,T1,partly,yes,https://metropol-berlin.de/event/2027-01-08-berlin-bowie-fest-2027/,"KNTRST productions is credited as presenter, which counted as yes elsewhere. Seller only visible in the link.",retested
+Metropol,L1,yes,yes,https://metropol-berlin.de/en/faq/,English FAQ handles admission and refunds. Wheelchair access is absent from it.,retested
+Admiralspalast,T1,yes,yes,https://www.admiralspalast.theater/veranstaltung/max-raabe-palast-orchester-komm-mal-her.html,Konzertbüro Augsburg is labelled organiser; every date links to Eventim.,retested
+Admiralspalast,L1,not_found,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,"Visit page and one event page are German only, with no language switch or English link.",retested
+Velodrom,T1,yes,yes,https://www.velodrom.de/en/events/event/bullet-for-my-valentine-velodrom-2027-02-17,Trinity Music is labelled local promoter and Eventim presale is mentioned. The ticket button address is malformed.,retested
+Waldbühne,T1,yes,yes,https://www.waldbuehne-berlin.de/en/event/clueso_2027-09-04_18/,Semmel Concerts is labelled promoter; the buy button opens Eventim.,retested
+Parkbühne Wuhlheide,T1,yes,yes,https://www.wuhlheide.de/programm/ikkimel/2027-06-12,All Artists Agency is labelled organiser; the ticket button opens Eventim.,retested
+Parkbühne Wuhlheide,P1,partly,partly,https://www.wuhlheide.de/datenschutz,Refers to a host and partners without identifying either. Notice ends after the cookie section.,retested
+Philharmonie Berlin,T1,partly,partly,https://www.berliner-philharmoniker.de/en/concert/calendar/57099/,The orchestra appears as host of a guest ensemble. Neither organiser nor seller is stated outright.,retested
+Konzerthaus Berlin,T1,yes,yes,https://www.konzerthaus.de/en/programm/synergia-piano-trio/13475,Neue Philharmonie is labelled promoter; buyers are told the purchase happens on an external organiser page.,retested
+Heimathafen Neukölln,T1,yes,yes,https://heimathafen-neukoelln.de/events/siegfried-und-joy-2026/,Credits Magic United / Siegfried & Joy and rules out sales through the house. No seller identified.,retested
+Heimathafen Neukölln,T2,partly,partly,https://cdn.reservix.com/AGB/AGB_Ticketkunde_RX_DE.pdf,"Reservix terms point buyers to the organiser. House FAQ, ticket page and house rules skip cancellations.",retested
+Heimathafen Neukölln,L1,not_found,not_found,https://heimathafen-neukoelln.de/,"Home, FAQ, ticket and event pages are German only, without a language switch.",retested
+Gretchen,T1,yes,yes,https://www.gretchen-club.de/en/detail.php?id=3583,"Gretchen itself is the promoter; tix4gigs, Resident Advisor and rausgegangen are linked by name.",retested
+Hole44,T1,yes,yes,https://hole-berlin.de/en/event/2026-12-29-extrabreit/,Trinity Music is credited as presenter; the ticket link is labelled Eventim.,retested
+Hole44,T2,partly,partly,https://hole-berlin.de/en/event/2027-04-03-victory/,Only the cancelled Victory show explains returns. The info page has no general rule.,retested
+Hole44,T3,partly,partly,https://hole-berlin.de/en/,Most moved shows keep existing tickets valid. The info page has no general rule.,retested
+Frannz Club,T1,yes,yes,https://frannz.eu/,"Two listings credit a presenter, Trinity or Loft Concert, and link to Eventim.",retested

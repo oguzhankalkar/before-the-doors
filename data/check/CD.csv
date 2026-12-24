@@ -1,0 +1,91 @@
+venue,question,old_answer,new_answer,url,note,how
+Lido,A1,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,Venue and contact pages silent. The linked technical PDF only mentions narrow stairs to a production office.,retested
+Lido,A2,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,"Venue page, contact page and linked technical PDF do not mention an accessible toilet.",retested
+Lido,A3,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,"Venue page, contact page and linked technical PDF say nothing about wheelchair places.",retested
+Lido,A4,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,"Venue page, contact page and linked technical PDF say nothing about companions.",retested
+Lido,A5,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,Nothing for deaf or hard of hearing visitors on the venue and contact pages.,retested
+Lido,A6,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,Nothing for blind or low-vision visitors on the venue and contact pages.,retested
+Lido,A7,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,No visitor information. The technical PDF lists strobe lights as equipment only.,retested
+Lido,A8,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,A general email and a lost property email; neither is linked to access questions.,retested
+Lido,T1,yes,yes,https://www.lido-berlin.de/events/2026-12-31-furiosa---queer-international-new-years-eve,"Names Furiosa as presenter and links to rausgegangen.de, labelled by name, for tickets.",unchanged_not_retested
+Lido,T2,not_found,not_found,https://www.lido-berlin.de/,"One show is marked cancelled, but nothing says what happens to the money.",unchanged_not_retested
+Lido,T3,partly,partly,https://www.lido-berlin.de/,Notes on two moved shows say tickets stay valid; no general rule found.,ruling
+Lido,R1,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,No bag rules on the venue and contact pages.,retested
+Lido,R2,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,No age rules on the venue and contact pages.,retested
+Lido,L1,not_found,not_found,https://www.lido-berlin.de/pages/das-lido,Only a short venue description is in English; it has no access or entry information.,retested
+Lido,P1,yes,partly,https://www.lido-berlin.de/pages/datenschutz,"Names Google and YouTube, but also mentions technical service providers without naming them.",retested
+Metropol,A1,partly,partly,https://metropol-berlin.de/event-location/,Hire page describes stairs from the foyer to the main hall; nothing on step-free entry or a lift.,retested
+Metropol,A2,not_found,not_found,https://metropol-berlin.de/faq/,"Hire page lists toilets on each level, but does not say whether any is accessible.",retested
+Metropol,A3,not_found,not_found,https://metropol-berlin.de/faq/,"FAQ, contact and hire pages say nothing about wheelchair places.",retested
+Metropol,A4,not_found,not_found,https://metropol-berlin.de/faq/,"FAQ, contact and hire pages say nothing about companions.",retested
+Metropol,A5,not_found,not_found,https://metropol-berlin.de/faq/,None of the nine FAQ questions covers deaf or hard of hearing visitors.,retested
+Metropol,A6,not_found,not_found,https://metropol-berlin.de/faq/,Nothing for blind or low-vision visitors; the FAQ only allows sticks for people with walking impairments.,retested
+Metropol,A7,not_found,not_found,https://metropol-berlin.de/faq/,"None of the nine FAQ questions covers strobe, loudness or quiet space.",retested
+Metropol,A8,not_found,not_found,https://metropol-berlin.de/contact/,General form and email only; neither is linked to access questions.,retested
+Metropol,T1,partly,partly,https://metropol-berlin.de/event/2027-01-08-berlin-bowie-fest-2027/,"Names KNTRST productions as presenter. Ticket link goes to krasserstoff.com, but the page never names the seller.",unchanged_not_retested
+Metropol,T2,yes,yes,https://metropol-berlin.de/faq/,Return the ticket where you bought it and the price is refunded.,retested
+Metropol,T3,yes,yes,https://metropol-berlin.de/faq/,Tickets normally stay valid; the concert page has the details.,retested
+Metropol,R1,partly,partly,https://metropol-berlin.de/faq/,"FAQ has a list of banned items, but no rule that names bags or gives a size.",retested
+Metropol,R2,not_found,not_found,https://metropol-berlin.de/faq/,FAQ and contact page give no age rules.,retested
+Metropol,L1,yes,yes,https://metropol-berlin.de/en/faq/,"English FAQ covers entry, banned items, refunds and moved shows. Access is missing in both languages.",unchanged_not_retested
+Metropol,P1,yes,yes,https://metropol-berlin.de/privacy-policy,"Names All-Inkl, Google, GoDaddy (ManageWP) and Spotify, plus a general line about external parties.",retested
+Admiralspalast,A1,yes,yes,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Says barrier-free entry to the theatre is possible coming from Friedrichstraße station; a lift serves the upper levels.,retested
+Admiralspalast,A2,yes,yes,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Accessible toilets for women and men on the ground floor.,retested
+Admiralspalast,A3,yes,partly,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,"Six stalls spaces. Says to mention it when buying, but not whom to tell or how.",retested
+Admiralspalast,A4,partly,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,"Visit, FAQ and entry rules pages say nothing about companions.",retested
+Admiralspalast,A5,not_found,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Visit page has nothing for deaf or hard of hearing visitors.,retested
+Admiralspalast,A6,not_found,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Visit page has nothing for blind visitors; the entry rules do not mention assistance dogs.,retested
+Admiralspalast,A7,yes,yes,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,"Sensory bags can be borrowed at the cloakroom for a deposit, while stocks last. No strobe information found.",retested
+Admiralspalast,A8,not_found,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,One general email for all enquiries; not linked to access questions.,retested
+Admiralspalast,T1,yes,yes,https://www.admiralspalast.theater/veranstaltung/max-raabe-palast-orchester-komm-mal-her.html,Names Konzertbüro Augsburg GmbH as organiser; ticket links go to Eventim.,unchanged_not_retested
+Admiralspalast,T2,partly,not_found,https://www.admiralspalast.theater/faq.html,"FAQ, visit and entry rules pages say nothing about refunds for cancelled shows.",retested
+Admiralspalast,T3,not_found,not_found,https://www.admiralspalast.theater/faq.html,FAQ and visit pages say nothing about moved shows.,retested
+Admiralspalast,R1,yes,yes,https://www.admiralspalast.theater/einlassbestimmungen.html,Bags with a side longer than A4 are banned; limited storage for 5 euros.,retested
+Admiralspalast,R2,not_found,not_found,https://www.admiralspalast.theater/einlassbestimmungen.html,"No age rules on the visit, FAQ or entry rules pages.",retested
+Admiralspalast,L1,not_found,not_found,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,"Visit, FAQ and entry rules pages are in German; no English version found.",unchanged_not_retested
+Admiralspalast,P1,yes,partly,https://www.admiralspalast.theater/datenschutz.html,"Names Google, Facebook, SoundCloud, SurveyMonkey and others, but also mentions advertising partners without naming them.",retested
+Velodrom,A1,yes,yes,https://www.velodrom.de/en/visit/accessibility,"Two lifts reach the entrance level; routes to seats, food and toilets are described as fully accessible.",retested
+Velodrom,A2,yes,yes,https://www.velodrom.de/en/visit/accessibility,"Accessible toilets are mentioned, with accessible routes to them. No location given.",retested
+Velodrom,A3,partly,partly,https://www.velodrom.de/en/visit/accessibility,"Says to state the need when booking, but gives no phone number, link or seller.",retested
+Velodrom,A4,partly,partly,https://www.velodrom.de/en/visit/accessibility,Mentions seats for companions; nothing on price or how to get the companion ticket.,retested
+Velodrom,A5,not_found,not_found,https://www.velodrom.de/en/visit/accessibility,"Access page, FAQ and house rules have nothing for deaf or hard of hearing visitors.",retested
+Velodrom,A6,partly,partly,https://www.velodrom.de/en/visit/accessibility,Guide dog users are asked to email before the event. No other support for low vision described.,retested
+Velodrom,A7,partly,not_found,https://www.velodrom.de/en/visit/faq,Only a general noise notice with hearing protection on site. Nothing on strobe or quiet space.,ruling
+Velodrom,A8,partly,yes,https://www.velodrom.de/en/visit/accessibility,Access page gives an email address for guide dog visits and wheelchair parking requests.,retested
+Velodrom,T1,yes,yes,https://www.velodrom.de/en/events/event/bullet-for-my-valentine-velodrom-2027-02-17,Trinity Music named as local promoter and Eventim as presale seller; the ticket button link looks broken.,unchanged_not_retested
+Velodrom,T2,not_found,not_found,https://www.velodrom.de/en/visit/faq,FAQ and house rules say nothing about refunds for cancelled shows.,retested
+Velodrom,T3,not_found,not_found,https://www.velodrom.de/en/visit/faq,FAQ and house rules say nothing about tickets for moved shows.,retested
+Velodrom,R1,yes,yes,https://www.velodrom.de/en/visit/admission-and-security,Bags up to A4 allowed after inspection; storing a larger one costs 5 euros.,retested
+Velodrom,R2,yes,yes,https://www.velodrom.de/en/visit/faq,"Under 16 only with a guardian, or an authorised adult plus consent form. Organisers may be stricter.",retested
+Velodrom,L1,yes,yes,https://www.velodrom.de/en/visit/accessibility,"Access, entry, FAQ and house rules are all available in English.",retested
+Velodrom,P1,yes,yes,https://www.velodrom.de/en/privacy-policy/,"Names DomainFactory, jweiland.net, CleverReach, Google, Vimeo and Adobe, plus a general line about external parties.",retested
+Waldbühne,A1,yes,yes,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,Barrier-free as far as the upper tier; other blocks and the interior need stairs.,retested
+Waldbühne,A2,yes,yes,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,Accessible toilets are near the wheelchair area.,retested
+Waldbühne,A3,yes,partly,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Access page and FAQ give different phone numbers for wheelchair tickets. Both also point to the organiser.,ruling
+Waldbühne,A4,partly,partly,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,A phone line sells wheelchair tickets with a companion; whether the companion pays is not stated.,retested
+Waldbühne,A5,could_not_check,could_not_check,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Access page is silent. The linked Reisen für Alle listing showed no content and its PDF would not open.,retested
+Waldbühne,A6,partly,partly,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Guide dogs admitted with proof and an email beforehand. The linked access audit could not be read.,retested
+Waldbühne,A7,could_not_check,could_not_check,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Visitor pages only warn that sound levels can harm small children. The linked access audit could not be read.,retested
+Waldbühne,A8,yes,yes,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Email address offered for special seating requests and guide dog notices.,retested
+Waldbühne,T1,yes,yes,https://www.waldbuehne-berlin.de/en/event/clueso_2027-09-04_18/,Semmel Concerts named as promoter; ticket button leads to Eventim.,unchanged_not_retested
+Waldbühne,T2,partly,partly,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,Tickets may go back to the point of purchase; refund questions are left to the promoter.,retested
+Waldbühne,T3,not_found,not_found,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,"FAQ, admission conditions and house rules do not cover tickets for moved shows.",retested
+Waldbühne,R1,yes,yes,https://www.waldbuehne-berlin.de/en/house-rules/,One bag up to A4 per person; storage on site costs 5 euros per item.,retested
+Waldbühne,R2,yes,yes,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,Under 6 with a parent; under 16 with an adult and written consent; from 16 alone until midnight.,retested
+Waldbühne,L1,yes,yes,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Access page and FAQ are in English; the house rules page still shows some rules in German.,retested
+Waldbühne,P1,yes,partly,https://www.waldbuehne-berlin.de/en/data-privacy/,"Names Google, YouTube, Facebook, Twitter and Spotify, but not the outside firm that hosts the website.",retested
+Parkbühne Wuhlheide,A1,partly,partly,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,"Separate access near the north entrance with staff help, but never says whether it is step-free.",retested
+Parkbühne Wuhlheide,A2,partly,partly,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Staff will point out suitable toilets; the page never says clearly that they are accessible.,retested
+Parkbühne Wuhlheide,A3,yes,yes,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,"Buy from the organiser of the event, not the venue; about 20 places.",retested
+Parkbühne Wuhlheide,A4,partly,partly,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Room for one companion beside the wheelchair place; no price given.,retested
+Parkbühne Wuhlheide,A5,not_found,not_found,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Access page and FAQ have nothing for deaf or hard of hearing visitors.,retested
+Parkbühne Wuhlheide,A6,not_found,not_found,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Nothing for blind visitors. The entry page bans animals without mentioning guide dogs.,retested
+Parkbühne Wuhlheide,A7,not_found,not_found,https://www.wuhlheide.de/besucherinfo/faq,"FAQ, access and entry pages have nothing on strobe, loudness or quiet space.",retested
+Parkbühne Wuhlheide,A8,not_found,not_found,https://www.wuhlheide.de/kontakt,General form and phone number only; neither is linked to access questions.,retested
+Parkbühne Wuhlheide,T1,yes,yes,https://www.wuhlheide.de/programm/ikkimel/2027-06-12,All Artists Agency named as organiser; ticket button leads to Eventim.,unchanged_not_retested
+Parkbühne Wuhlheide,T2,not_found,not_found,https://www.wuhlheide.de/besucherinfo/faq,FAQ and contact page say nothing about refunds for cancelled shows.,retested
+Parkbühne Wuhlheide,T3,not_found,not_found,https://www.wuhlheide.de/besucherinfo/faq,FAQ says nothing about tickets for moved shows.,retested
+Parkbühne Wuhlheide,R1,yes,partly,https://www.wuhlheide.de/besucherinfos/einlass,Entry page allows small handbags up to A4; the FAQ's list of permitted items leaves them out.,ruling
+Parkbühne Wuhlheide,R2,yes,yes,https://www.wuhlheide.de/besucherinfo/faq,Under 16 with a guardian or authorised adult; from 16 alone until midnight; babies depend on the organiser.,retested
+Parkbühne Wuhlheide,L1,not_found,not_found,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Pages are in German; the English switch leads nowhere.,retested
+Parkbühne Wuhlheide,P1,partly,partly,https://www.wuhlheide.de/datenschutz,"Mentions a hosting provider and cooperation partners, but names no company.",unchanged_not_retested

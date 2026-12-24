@@ -1,0 +1,90 @@
+[
+{
+"v": "Tempodrom",
+"t": "Wheelchair ticket phone number",
+"u1": "https://www.tempodrom.de/en/visitor_information/disabled-access/",
+"s1": "Wheelchair and companion tickets: +49 421 353638",
+"u2": "https://www.tempodrom.de/en/visitor_information/frequently-asked-questions/",
+"s2": "Wheelchair tickets: +49 1806 554 111, listed on the access page as the general hotline"
+},
+{
+"v": "Tempodrom",
+"t": "Number of accessible parking spaces",
+"u1": "https://www.tempodrom.de/en/visitor_information/disabled-access/",
+"s1": "16 spaces on the forecourt",
+"u2": "https://www.tempodrom.de/site/assets/files/1070/kurzbericht_tempodrom_pa-14290-2025_de.pdf",
+"s2": "Ten spaces"
+},
+{
+"v": "Huxleys Neue Welt",
+"t": "Age from which visitors may come without an adult",
+"u1": "https://huxleysneuewelt.de/en/faq/",
+"s1": "Ages 6 to 15 need a parent, guardian or authorised adult",
+"u2": "https://huxleysneuewelt.de/en/house-rules/",
+"s2": "Accompaniment required only below 14"
+},
+{
+"v": "Astra Kulturhaus",
+"t": "Parking on site",
+"u1": "https://www.astra-berlin.de/pages/das-astra",
+"s1": "Has an accessible parking space; disabled visitors should register ahead so enough parking can be provided",
+"u2": "https://www.astra-berlin.de/pages/kontakt",
+"s2": "No parking spaces on the grounds"
+},
+{
+"v": "Waldbühne",
+"t": "Phone number for wheelchair tickets",
+"u1": "https://waldbuehne-berlin.de/en/visitor-information/disabled-access/",
+"s1": "Call +49 421 353638 for a wheelchair ticket with companion",
+"u2": "https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/",
+"s2": "Call the ticket hotline +49 1806 570070"
+},
+{
+"v": "Heimathafen Neukölln",
+"t": "Foyer access",
+"u1": "https://heimathafen-neukoelln.de/service/faqs/",
+"s1": "The foyer, gallery, studio and cloakroom can only be reached by stairs.",
+"u2": "https://heimathafen-neukoelln.de/barrierefreiheit/",
+"s2": "The box office is on the ground floor without steps, and the foyer contains the stairs up to the studio."
+},
+{
+"v": "Heimathafen Neukölln",
+"t": "Minimum age",
+"u1": "https://heimathafen-neukoelln.de/service/faqs/",
+"s1": "General rule bars under-twos; an under-six limit appears in the section on concerts.",
+"u2": "https://heimathafen-neukoelln.de/wp-content/uploads/2026/07/2026_HHNK_Hausordnung.pdf",
+"s2": "Under-sixes are barred from all events except those meant for children."
+},
+{
+"v": "Uber Arena",
+"t": "Under-16s without an adult",
+"u1": "https://www.uber-arena.de/ihr-besuch/frequently-asked-questions",
+"s1": "Under-16s may enter only with a parent, guardian or authorised adult",
+"u2": "https://www.uber-arena.de/die-arena/jugendschutz",
+"s2": "At sports, family and other non-concert events, under-16s are generally admitted alone until 23:00"
+},
+{
+"v": "Uber Eats Music Hall",
+"t": "Under-16s without an adult",
+"u1": "https://www.uber-eats-music-hall.de/en/die-arena/faqs",
+"s1": "Under-16s may enter only with a parent, guardian or authorised adult",
+"u2": "https://www.uber-eats-music-hall.de/en/the-music-hall/age-restrictions",
+"s2": "At sports, family and other non-concert events, under-16s are generally admitted alone until 23:00"
+},
+{
+"v": "Uber Arena",
+"t": "Parking price for visitors with an aG mark",
+"u1": "https://www.uber-arena.de/ihr-besuch/barrierefreiheit",
+"s1": "7.50 euros on event days in the Arena garage",
+"u2": "https://www.uber-arena.de/ihr-besuch/parken",
+"s2": "8.00 euros in the Arena and Plaza garages"
+},
+{
+"v": "Uber Arena",
+"t": "Number of wheelchair places",
+"u1": "https://www.uber-arena.de/ihr-besuch/barrierefreiheit",
+"s1": "Up to 130 places for wheelchair users",
+"u2": "https://www.uber-arena.de/assets/doc/Kurzbericht_Uber_Arena_PA-14848-2025_de-1-de2c7835b3.pdf",
+"s2": "Up to 56 places for wheelchair users and companions, depending on the event"
+}
+]

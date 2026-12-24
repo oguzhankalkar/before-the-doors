@@ -1,0 +1,37 @@
+venue,question,current_answer,suggested_answer,url,evidence,confidence
+Columbiahalle,A1,yes,yes,https://columbiahalle.berlin/faq.html,"Calls hall barrier-free with courtyard entry; steps not mentioned, so the answer rests on that label alone.",medium
+Columbiahalle,A3,partly,partly,https://columbiahalle.berlin/fragen-antworten.html,Platform requires the matching ticket and organiser answers questions; where to get that ticket is not said.,medium
+Huxleys Neue Welt,A1,yes,yes,https://huxleysneuewelt.de/en/accessibility/,Lift to the hall is reached directly from the main entrance; no steps mentioned.,high
+Huxleys Neue Welt,A3,not_found,not_found,https://huxleysneuewelt.de/en/accessibility/,Closed-off area by the stage described; no booking route or contact details on the page.,high
+Tempodrom,A1,yes,yes,https://www.tempodrom.de/en/visitor_information/disabled-access/,States step-free entry and that all guest areas are reached without steps or by lift.,high
+Tempodrom,A3,partly,partly,https://www.tempodrom.de/en/visitor_information/disabled-access/,Access page gives a 0421 number; FAQ gives the 01806 hotline for the same tickets.,high
+Festsaal Kreuzberg,A1,yes,yes,https://festsaal-kreuzberg.de/en/info/q-and-a/,Both language versions call all entrances barrier-free; English adds a ramp.,high
+Festsaal Kreuzberg,A3,not_found,not_found,https://festsaal-kreuzberg.de/de/info/faq/,German page mentions a platform; no reservation route on either language page.,high
+SO36,A1,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,"Three steps at main entrance; call button summons help for an accessible entrance, never explicitly called step-free.",medium
+SO36,A3,yes,yes,https://www.so36.com/uploads/so36/skin/asset/file/64847/SO36_Getting_In___Getting_Around.pdf,Register for the platform by email a week ahead; platform exists only at some events.,high
+Astra Kulturhaus,A1,yes,yes,https://www.astra-berlin.de/pages/das-astra,Says the venue is completely barrier-free; entrance itself not described.,medium
+Astra Kulturhaus,A3,not_found,not_found,https://www.astra-berlin.de/pages/das-astra,"Platform listed; advance registration is explained by parking needs, not by places.",medium
+Lido,A1,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,Neither the contact nor the venue page mentions access; technical PDF not reopened.,medium
+Lido,A3,not_found,not_found,https://www.lido-berlin.de/pages/kontakt,Neither the contact nor the venue page mentions wheelchair places; technical PDF not reopened.,medium
+Metropol,A1,partly,partly,https://metropol-berlin.de/event-location/,Hire page routes guests from foyer to main hall by stairs; no lift or step-free route mentioned.,medium
+Metropol,A3,not_found,not_found,https://metropol-berlin.de/faq/,FAQ and hire page contain nothing on wheelchair places.,high
+Admiralspalast,A1,yes,yes,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Step-free entry described from the Friedrichstrasse station side; lift serves the upper levels.,high
+Admiralspalast,A3,partly,partly,https://www.admiralspalast.theater/rund-um-den-theaterbesuch.html,Asks buyers to mention a wheelchair place at purchase; exact sentence names no recipient or channel.,high
+Velodrom,A1,yes,yes,https://www.velodrom.de/en/visit/accessibility,Two lifts lead to the main entrance level.,high
+Velodrom,A3,partly,partly,https://www.velodrom.de/en/visit/accessibility,Says to indicate the need when booking; no phone number or booking link on the page.,medium
+Waldbühne,A1,yes,yes,https://www.waldbuehne-berlin.de/en/visitor-information/frequently-asked-questions/,Barrier-free as far as the upper tier; other blocks and interior need stairs.,high
+Waldbühne,A3,partly,partly,https://waldbuehne-berlin.de/en/visitor-information/disabled-access/,Access page gives a 0421 number; FAQ gives the 01806 hotline.,high
+Parkbühne Wuhlheide,A1,partly,partly,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,Dedicated wheelchair access by the north entrance and staff help; steps or slopes not mentioned.,medium
+Parkbühne Wuhlheide,A3,yes,yes,https://www.wuhlheide.de/besucherinfos/barrierefreiheit,"Directs wheelchair users to the event organiser, linked from each concert page.",high
+Philharmonie Berlin,A1,partly,partly,https://www.berliner-philharmoniker.de/en/your-visit/accessibility/,"Sixteen wheelchair-box spaces, but no step-free entrance described and some areas may not be barrier-free.",medium
+Philharmonie Berlin,A3,yes,yes,https://www.berliner-philharmoniker.de/en/your-visit/accessibility/,Wheelchair box described; page gives ticket office phone and email.,medium
+Konzerthaus Berlin,A1,partly,partly,https://www.konzerthaus.de/en/visit,Lift through the Charlottenstrasse stage entrance; route never called step-free.,medium
+Konzerthaus Berlin,A3,yes,yes,https://www.konzerthaus.de/de/kartenkauf,"Wheelchair tickets by hotline, email or visitor service; phone and email appear on the same page.",high
+Heimathafen Neukölln,A1,yes,yes,https://heimathafen-neukoelln.de/barrierefreiheit/,Hall is on the ground floor and step-free; FAQ agrees about the hall.,high
+Heimathafen Neukölln,A3,yes,yes,https://heimathafen-neukoelln.de/barrierefreiheit/,Announce the visit ahead by phone or ticket email; both contacts are given.,high
+Gretchen,A1,yes,yes,https://www.gretchen-club.de/en/contact,Says wheelchair accessible; built-in ramps inside and a mobile ramp at the entrance.,high
+Gretchen,A3,not_found,not_found,https://www.gretchen-club.de/en/contact,"Ramps, toilet and free companion covered; nothing on reserving a place.",medium
+Hole44,A1,yes,yes,https://hole-berlin.de/en/accessibility/,Concert hall and toilets reachable barrier-free through the main entrance.,high
+Hole44,A3,yes,partly,https://hole-berlin.de/en/accessibility/,"No dedicated section; asks for early arrival and advance email but shows no address, the gap marked partly under A8.",medium
+Frannz Club,A1,not_found,not_found,https://frannz.eu/,Nothing on programme or hire pages; programme page only read in parts from a stored copy.,medium
+Frannz Club,A3,not_found,not_found,https://frannz.eu/,Nothing on wheelchair places on programme or hire pages; programme page only partly readable.,medium
