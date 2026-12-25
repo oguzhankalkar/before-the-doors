@@ -4,346 +4,280 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Before the doors</title>
-<meta name="claude:search" content="A study of what 20 Berlin music venues tell visitors before they buy a ticket: wheelchair access, hearing support, refunds, moved shows, bags, age and language. Readers pick a question or a venue and see every answer with its source link, then causes, a better booking process, requirements and how often the AI agents were wrong. Ice blue, lavender and midnight navy with rows of ticket stubs. In English and German. Also called an accessibility information audit or venue comparison.">
-<style>
-@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1130);--ink:light-dark(#101a4a,#e9f0ff);--soft:light-dark(#eef4ff,#161f4d);--line:light-dark(#101a4a33,#e9f0ff33);--link:light-dark(#1f3fb8,#a5c8ff);--ice:#c5defc;--lilac:#d3cbf7;--dark:#101a4a;--blue:#0a2989;--crystal:light-dark(#0b7f94,#5fdbe6)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:68%;font-weight:800;line-height:1.02;text-wrap:balance;margin:0}
-h1{font-size:clamp(38px,7vw,76px)}h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:23px;line-height:1.12}
-p{margin:0;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
-.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-.ice{background:var(--ice);color:var(--dark)}.lilac{background:var(--lilac);color:var(--dark)}.lilac a{color:var(--dark)}.ice a{color:var(--dark)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.f strong,.ai strong{color:var(--crystal)}
-</style>
-<meta name="description" content="What 20 Berlin music venues tell visitors about access, refunds and entry before they buy a ticket.">
+<meta name="description" content="What the websites of 20 Berlin music venues tell you before you buy a ticket, and what you'd still have to ask.">
 <meta property="og:title" content="Before the doors">
-<meta property="og:description" content="What 20 Berlin music venues tell visitors before they buy a ticket. 300 answers, each with its source.">
+<meta property="og:description" content="What the websites of 20 Berlin music venues tell you before you buy a ticket, and what you'd still have to ask.">
 <meta property="og:image" content="https://oguzhankalkar.github.io/before-the-doors/preview.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Besley;src:url(fonts/besley.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#f1f5f5,#17191e);--ink:light-dark(#17191e,#e8ecec);--soft:light-dark(#4b565b,#aab4b8);--rule:light-dark(#b9c4c6,#434a52);--strong:light-dark(#17191e,#8b959a);
+--link:light-dark(#005a70,#8fd6e8);--yellow:#f4c81c;--mark:light-dark(#ffe063,#6b5708);--red:light-dark(#d23a2e,#ff7d6b);--blue:light-dark(#1674a8,#6cc0ea)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 Atkinson,Verdana,sans-serif;overflow-x:clip}
+::selection{background:var(--yellow);color:#17191e}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:Besley,Georgia,serif;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(2.7rem,8.4vw,5.6rem);line-height:1;letter-spacing:-.025em}
+h2{font-weight:700;font-size:clamp(1.65rem,3.4vw,2.2rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:1rem}
+h3{font-weight:700;font-size:1.12rem;line-height:1.3}
+p{margin:0 0 1.1em;text-wrap:pretty}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--bg);padding:8px;z-index:9}
+
+.w{width:min(1180px,100% - 48px);margin-inline:auto}
+.top{display:flex;justify-content:flex-end;padding:14px 0}
+.top button{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;min-height:44px}
+.head{padding:clamp(4px,2vw,26px) 0 clamp(26px,4vw,44px)}
+.lead{font:500 clamp(1.3rem,2.5vw,1.75rem)/1.36 Besley,Georgia,serif;margin:.8em 0 0;max-width:31em}
+
+figure{margin:0}
+figure img{display:block;width:100%;height:clamp(230px,41vw,600px);object-fit:cover;object-position:60% 40%;background:#17191e}
+figcaption{font-size:.89rem;line-height:1.45;color:var(--soft);padding:10px 0 0}
+
+/* note column on the left, text in the middle, streamers on the right */
+.g{display:grid;grid-template-columns:240px minmax(0,640px);column-gap:64px}
+.g>*{grid-column:2}
+.g>.n{grid-column:1;font-size:.95rem;line-height:1.5;color:var(--soft);border-top:1px solid var(--rule);padding-top:10px;margin:.35em 0 1.5em;align-self:start;grid-row:span 2}
+.n p:last-child{margin:0}
+section{padding-top:clamp(52px,7vw,88px)}
+#start{padding-top:clamp(30px,4vw,52px)}
+@media(min-width:1181px){.wide{width:calc(100% + 130px)}}
+article{position:relative}
+.ribbon{position:absolute;pointer-events:none;top:0;right:0;width:150px;height:1500px;overflow:visible}
+.ribbon path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.num{margin-inline:.4em;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+.by{display:flex;gap:26px;margin:0 0 8px}
+.by button{min-height:44px;color:var(--link);text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
+.by [aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:none;cursor:default}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:start;vertical-align:top;font-weight:400;padding:11px 0}
+thead th{font-size:.89rem;line-height:1.25;color:var(--soft);vertical-align:bottom;border-bottom:1px solid var(--strong);padding-bottom:8px}
+tbody tr{border-bottom:1px solid var(--rule)}
+#t .c{text-align:end;width:84px;line-height:1.4;font-variant-numeric:tabular-nums}
+#t tbody th{padding:0}
+#t th button{display:flex;gap:10px;width:100%;padding:11px 12px 11px 0;line-height:1.4}
+#t th button:hover span{text-decoration:underline;text-underline-offset:.2em}
+#t th svg{flex:none;width:12px;height:12px;margin-top:.42em;transition:rotate .18s}
+#t [aria-expanded=true] svg{rotate:90deg}#t [aria-expanded=true]{font-weight:700}
+#t .open{border-bottom-color:transparent}
+.a{list-style:none;margin:0 0 20px;padding:0 0 0 22px}
+.a li{padding:9px 0;font-size:1rem;line-height:1.5}
+.a li+li{border-top:1px solid var(--rule)}
+.a b{font-weight:700}.a i{font-style:normal;color:var(--soft)}
+.a span{display:block}
+.small{font-size:.95rem;color:var(--soft);margin-top:14px}
+
+#c td,#c th{padding:13px 22px 13px 0;font-size:1rem;line-height:1.5;width:36%}#c tbody th{width:28%}#c th b{display:block}
+.tpl{border-block:1px solid var(--strong);padding:22px 0 6px;margin:26px 0 14px}
+.tpl h3{margin-top:0}.tpl dt{font-weight:700}.tpl dd{margin:0 0 .85em}
+.btn{min-height:48px;padding:10px 20px;background:var(--ink);color:var(--bg);font-weight:700;border-radius:3px}
+.btn:hover{background:var(--link)}
+ol{padding-left:1.3em;margin:0 0 1.1em}ol li{padding-left:.25em;margin-bottom:.4em}
+footer{margin-top:clamp(56px,7vw,88px);padding:20px 0 48px;font-size:.95rem;color:var(--soft)}
+footer .g{border-top:1px solid var(--strong);padding-top:18px}
+
+@media(max-width:1180px){.ribbon{width:90px}.g{column-gap:48px;grid-template-columns:210px minmax(0,640px)}}
+@media(max-width:900px){
+ .g{display:block}.g>.n{margin:1.3em 0 1.6em;padding:10px 0 0 0}
+ .w{width:min(640px,100% - 40px)}
+ .ribbon{width:44px;height:330px;right:-8px}
+ figcaption{padding-right:44px}#start{padding-top:26px}#start>:first-child{padding-right:38px}
+}
+@media(max-width:600px){
+ #t{table-layout:fixed}#t th button span{hyphens:auto;hyphenate-limit-chars:12 5 5;overflow-wrap:break-word;min-width:0}
+ #t .c{width:64px;padding-left:6px}#t .c:nth-child(2){width:38px}#t thead th{font-size:.8rem}
+ .a{padding-left:0}
+ #c thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #c tr,#c th,#c td{display:block;width:auto!important;padding-right:0}#c tr{padding:14px 0}#c th,#c td{padding:0 0 8px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.ribbon,.top,.by,.btn{display:none}}
+</style>
 </head>
 <body>
-<main>
-<style>
-.top{padding-top:clamp(24px,4vw,48px)}.lang{display:flex;gap:8px;margin-bottom:26px}.lang button{margin:0;min-height:44px;padding:8px 16px;background:none;color:var(--dark);border:2px solid var(--dark)}.lang button[aria-pressed=true]{background:var(--dark);color:var(--ice)}
-.top p.lead{font-size:clamp(18px,2vw,21px);margin-top:18px}
-.stubs{margin-top:clamp(28px,4vw,48px);display:grid;gap:22px}
-.row b{display:block;font-size:19px;font-weight:700;margin-bottom:8px}
-.line{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:clamp(2px,.5vw,7px)}
-.stub{aspect-ratio:1/2.1;border:2px solid var(--dark);border-radius:3px;position:relative}
-.stub::after{content:"";position:absolute;left:0;right:0;top:27%;border-top:2px dashed var(--dark)}
-.stub.on{background:var(--dark)}.stub.on::after{border-color:var(--ice)}
-.top small{display:block;margin-top:16px;font-size:15px;max-width:70ch}
-</style>
-<header class="band ice top"><div class="in">
-<div class="lang" id="lang" role="group" aria-label="Language / Sprache"></div>
-<h1>Fourteen of 20 venues describe step-free entry. Three of them also say how to book a wheelchair place.</h1>
-<p class="lead">This project went through the websites of 20 music venues the way a visitor would, before buying a ticket. The welcome is often there. The next step often isn't.</p>
-<div class="stubs">
-<div class="row"><b>Clearly describes step-free or barrier-free entry: 14 of 20</b><div class="line" id="r1" role="img" aria-label="14 of 20 venues"></div></div>
-<div class="row"><b>Clearly says how to book a wheelchair place: 6 of 20</b><div class="line" id="r2" role="img" aria-label="6 of 20 venues. Three venues give both answers."></div></div>
+<a class="skip" href="#start" data-t>Skip to the text</a>
+<header>
+<div class="w top"><button type="button" id="lang"></button></div>
+<div class="w head">
+<h1>Before the doors</h1>
+<p class="lead" data-t>You use a wheelchair and your band is coming to Berlin. Which number do you call for a ticket?</p>
 </div>
-<small>Each column is one venue, in the same order in both rows. An empty stub means the answer was partial or not found. It doesn't mean wheelchair users aren't welcome: Philharmonie, Konzerthaus and Parkbühne Wuhlheide all sell wheelchair places. Round one, checked on 24 December 2026.</small>
-</div></header>
-<style>
-@media (prefers-reduced-motion:no-preference) and (scripting:enabled){
-.stub.on{transition:background-color .3s}.line.wait .stub.on{background:transparent}.line.wait .stub.on::after{border-color:var(--dark)}
-.b i u{transition:width .9s cubic-bezier(.2,.8,.2,1)}.bars.wait u{width:0!important}
-.flow li{transition:opacity .4s,transform .5s cubic-bezier(.3,1.5,.5,1)}.flow li.wait{opacity:0;transform:translateY(26px) scale(.94)}
-.guess{animation:pop .6s cubic-bezier(.3,1.4,.5,1)}@keyframes pop{from{transform:translateY(120%) rotate(5deg)}}
-}
-@media print{.guess{display:none}}
-.guess{position:fixed;z-index:5;right:max(20px,env(safe-area-inset-right));bottom:20px;width:min(390px,calc(100vw - 24px));max-height:calc(100vh - 40px);overflow:auto;background:var(--lilac);color:var(--dark);border:2px solid var(--dark);border-radius:8px;box-shadow:6px 6px 0 var(--dark);padding:18px 20px 20px}
-.guess[hidden],.guess [hidden]{display:none!important}.guess h2{font-size:25px;padding-right:44px}.guess p{margin-top:10px;font-size:16px}
-.guess .x{position:absolute;top:6px;right:6px;margin:0;width:44px;min-height:44px;padding:0;background:none;color:var(--dark);font-size:26px;line-height:1}
-.guess .opt{display:flex;gap:10px;margin-top:14px;padding-top:16px;border-top:2px dashed var(--dark)}.guess .opt button{flex:1;margin:0;font-size:22px;background:var(--dark);color:var(--lilac)}
-.guess .res button{margin-top:14px;background:var(--dark);color:var(--lilac)}.guess .res b{font-size:19px}
-.mini{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;margin-top:14px;padding-top:16px;border-top:2px dashed var(--dark)}.mini i{height:26px;border:2px solid var(--dark);border-radius:2px}.mini .on{background:var(--dark)}.mini .na{border-style:dotted}
-@media(max-width:600px){.guess{right:12px;bottom:12px;padding:14px 16px 16px}.guess h2{font-size:21px}}
-</style>
-<aside class="guess" id="guess" aria-label="Quick guess" hidden>
-<button class="x" type="button" id="gx" aria-label="Close">×</button>
-<h2>Take a guess: how many of the 20 say anything clear about strobe, noise or a quiet place?</h2>
-<div class="opt" id="gopt"><button type="button">3</button><button type="button">9</button><button type="button">15</button></div>
-<div class="res" id="gres" role="status"><div id="gin" hidden><div class="mini" id="gmini" aria-hidden="true"></div>
-<p><b id="gok">You got it, it's three.</b><b id="gno">It's only three.</b></p>
-<p>None of the three is about strobe. They offer sensory bags or sunflower lanyards. Two sites couldn't be fully read.</p>
-<button type="button" id="gsee">See all the answers</button></div></div>
-</aside>
+<figure>
+<picture><source media="(max-width:700px)" srcset="photo/streamers-900.jpg"><img src="photo/streamers.jpg" width="1900" height="900" fetchpriority="high" alt="Coloured paper streamers fly over a crowd at night. A few raised hands and phones, all seen from behind." data-alt></picture>
+<figcaption class="w" data-t>Open-air concert in Berlin, July 2023. None of the venues in this text. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crowd_at_Tokio_Hotel_concert_at_Christopher_Street_Day_Berlin_2023-07-22_47.jpg" target="_blank" rel="noopener">Leonhard Lenz</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped, face blurred</figcaption>
+</figure>
+</header>
 
-<style>
-.finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(28px,4vw,56px);margin-top:36px}
-.f{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
-.f strong{font-size:clamp(64px,8vw,104px);font-stretch:62%;font-weight:900;line-height:.8;min-width:1.15em}
-.f p{margin-top:8px}
-</style>
-<section class="band"><div class="in">
-<h2>What else is hard to find</h2>
-<div class="finds">
-<div class="f"><strong>13</strong><div><h3>venues where nothing was found for deaf or hard of hearing visitors</h3><p>Five do cover it. At Tempodrom, Uber Arena and Uber Eats Music Hall, a linked report says there is no induction loop, and that counts: now you know. Two sites couldn't be fully read.</p></div></div>
-<div class="f"><strong>6</strong><div><h3>have a general rule for your ticket when a show moves</h3><p>Five more say it only on the pages of particular shows. For a cancelled show, nine explain how you get your money back.</p></div></div>
-<div class="f"><strong>8</strong><div><h3>give both access and entry information in clear English</h3><p>Five have it in part. At Festsaal Kreuzberg, free entry for a wheelchair user's companion is on the German page and missing from the English one.</p></div></div>
-<div class="f"><strong>1</strong><div><h3>answers all five basic wheelchair questions</h3><p>Entry, toilet, booking, companion ticket and a written contact. It is Heimathafen Neukölln, a listed building whose studio can only be reached by stairs. It simply says so.</p></div></div>
+<main><article class="w">
+<svg class="ribbon" id="ribbon" viewBox="0 0 150 1500" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section class="g" id="start">
+<p data-t>At Tempodrom, that depends on the page you land on. The access page says <span class="num" data-r="circle red">0421 353638</span> and the FAQ says <span class="num" data-r="circle blue">01806 554 111</span> instead. Waldbühne gives two different numbers as well.</p>
+<p data-t>For this text, AI agents read the websites of 20 Berlin venues, from Lido to Waldbühne, always with the same 15 questions. Fourteen venues clearly describe a way in without steps or call themselves barrier-free. Five clearly say how to book a wheelchair place. <span data-r="highlight mark">Only two do both: SO36 and Heimathafen Neukölln.</span></p>
+<div class="n"><p data-t>“Not found” means it wasn't on the pages that were read. The venue may well have it.</p></div>
+<p data-t>That doesn't mean the other 18 don't want you there. Philharmonie, Konzerthaus and Parkbühne Wuhlheide all say how to get a wheelchair place. They are just less clear about the way in. So you'd still have to ask, and hope someone answers before the show sells out.</p>
+</section>
+
+<section class="g">
+<h2 data-t>It can be this simple</h2>
+<p data-t>SO36 has three steps at the front door. It says so, and it says what to do: there is a call button you use with a Euro key, and staff open the accessible entrance. If you want a place on the raised platform, you email at least a week ahead.</p>
+<p data-t>At Heimathafen Neukölln the hall and one toilet are on the ground floor, without steps. The studio, the gallery and the cloakroom need stairs. The toilet door is about 93 cm wide. It is the only one of the 20 that clearly answers all five wheelchair basics: getting in, toilet, booking, companion, and someone to write to.</p>
+<div class="n"><p data-t>Konzerthaus even names the rows: the wireless signal for hearing aids reaches rows 1 to 12 in the large hall and 1 to 6 in the small one.</p></div>
+<p data-t><span data-r="underline red">A clear no helps too.</span> Tempodrom and both Uber venues link a report that says there is no induction loop. That's bad news if you wear a hearing aid, but at least you know before you pay.</p>
+<p data-t>And at Admiralspalast you can borrow a sensory bag at the cloakroom. You leave a deposit, and it's while stocks last.</p>
+</section>
+
+<section class="g" id="answers">
+<h2 data-t>15 questions, 20 venues</h2>
+<p data-t>Open a question to see what each venue writes, with a link to the page. Or start with the venue you're going to.</p>
+<div class="n"><p data-t>“Clear” can also be a clear no. “Partly” means it's mentioned, but you'd still have to ask.</p><p data-t>Venues are in alphabetical order. There is no score.</p></div>
+<div>
+<div class="by" id="by"><button type="button" data-k="q" aria-pressed="true" data-t>By question</button><button type="button" data-k="v" aria-pressed="false" data-t>By venue</button></div>
+<table id="t"></table>
+<p class="small" data-t>Where a row doesn't add up to 20, the missing pages wouldn't open. Read on 24 December 2026, the two Uber ticket lists on 25 December.</p>
+<noscript><p>The table needs JavaScript. <a href="https://github.com/oguzhankalkar/before-the-doors/blob/main/data/answers.csv">All answers are also on GitHub</a>.</p></noscript>
 </div>
-</div></section>
+<p style="margin-top:1.6em" data-t>If you are deaf or hard of hearing, you'll come away with nothing from 13 of the 20 websites. And the only strobe warning that turned up is on a single event page at Astra.</p>
+<p data-t>If your show moves, six venues have a rule for your ticket. Five more explain it only on the page of the show that moved.</p>
+</section>
 
-<style>
-.bars{margin-top:30px;display:grid;gap:14px}.b{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr) 64px;gap:6px 20px;align-items:center}
-.b i{display:flex;height:26px;border:2px solid var(--ink);border-radius:3px;overflow:hidden}.b i u{display:block}
-.u1{background:var(--ink)}.u2{background:repeating-linear-gradient(135deg,var(--dark) 0 2px,var(--lilac) 2px 7px)}.u3{background:var(--bg)}.u4{background:var(--line)}
-.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:22px;font-size:15px;padding:0;list-style:none}.key u{display:inline-block;width:26px;height:16px;border:2px solid var(--ink);border-radius:2px;margin-right:8px;vertical-align:-2px}
-.b b{font-size:20px;text-align:right}
-@media(max-width:700px){.b{grid-template-columns:minmax(0,1fr) auto}.b i{grid-column:1/-1;grid-row:2}}
-</style>
-<section class="band" style="padding-top:0"><div class="in">
-<h2>Eleven of 15 questions get a clear answer from fewer than half the venues</h2>
-<p style="margin-top:16px">All 15 questions, from the one most venues answer to the one none does. Eighteen of 20 make clear who is behind a show or its tickets.</p>
-<ul class="key"><li><u class="u1"></u>Clear answer</li><li><u class="u2"></u>Partly</li><li><u class="u3"></u>Not found</li><li><u class="u4"></u>Couldn't check</li></ul>
-<div class="bars" id="bars"></div>
-</div></section>
+<section class="g">
+<h2 data-t>One website, two answers</h2>
+<p data-t>Eleven times, a venue's own pages say things that can't both be true. At Huxleys you can come without an adult from 14 or from 16, depending on where you read. Astra asks disabled visitors to register so there is enough parking. Its contact page says there is no parking.</p>
+<div class="wide"><table id="c"></table></div>
+</section>
 
-<style>
-#compare{background:var(--soft)}
-label.pick{display:block;font-weight:700;margin:28px 0 8px}
-select{font:inherit;font-size:18px;width:100%;max-width:680px;min-height:52px;padding:10px 14px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink)}
-.sum{margin:18px 0 22px;font-weight:600}
-.grp{border-top:3px solid var(--ink);padding:14px 0 26px;display:grid;grid-template-columns:210px minmax(0,1fr);gap:10px 32px}
-.grp h3 span{display:block;font-size:44px}
-.grp ul{list-style:none;margin:0;padding:0}.grp li{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:4px 20px}
-.grp li:last-child{border:0}.grp li b{font-weight:700}.grp li a{white-space:nowrap}
-@media(max-width:800px){.grp{grid-template-columns:minmax(0,1fr)}.grp h3 span{display:inline;margin-right:8px}.grp li{grid-template-columns:minmax(0,1fr)}.grp li a{padding:6px 0}}
-</style>
-<section class="band" id="compare"><div class="in">
-<h2>Ask all 20 venues one question</h2>
-<label class="pick" for="q">Your question</label>
-<select id="q"></select>
-<p class="sum" id="sum" aria-live="polite"></p>
-<div id="out"></div>
-<h2 style="margin-top:56px">Or read one venue</h2>
-<label class="pick" for="ven">Venue</label>
-<select id="ven"></select>
-<p class="sum" id="vsum" aria-live="polite"></p>
-<div id="vout"></div>
-<noscript><p>The comparison needs JavaScript. The same data is in answers.json.</p></noscript>
-</div></section>
+<section class="g">
+<h2 data-t>Why you end up asking</h2>
+<div class="n"><p data-t>These are guesses from the outside. Nobody at a venue has been interviewed yet.</p></div>
+<p data-t>A lot of pages describe the building and stop there. Columbiahalle, Huxleys, Festsaal Kreuzberg, Astra and Admiralspalast all mention a platform, an area or spaces for wheelchairs. None of them says clearly how you get one.</p>
+<p data-t>Others send you to the organiser, and that's a different company every night. Uber Arena and Uber Eats Music Hall list a contact for each show, but both lists have gaps. Deep Purple on 8 February 2027 is missing from one, Nothing But Thieves on 29 January from the other.</p>
+<div class="n"><p data-t>Same thing at Konzerthaus and Columbiahalle: details on wheelchair tickets were only on the German pages.</p></div>
+<p data-t>And some things are only written in German. At Festsaal Kreuzberg, a companion gets in free together with a wheelchair user. The English FAQ doesn't mention it.</p>
+</section>
 
-<style>
-.con{list-style:none;margin:32px 0 0;padding:0}
-.con li{display:grid;grid-template-columns:220px minmax(0,1fr) minmax(0,1fr);gap:8px 28px;padding:20px 0;border-top:2px solid var(--dark)}
-.con h3{font-size:21px}.con h3 span{display:block;font:400 16px/1.4 Archivo,sans-serif;font-stretch:100%;margin-top:4px}
-.con p a{display:inline-block;margin-top:4px}
-@media(max-width:800px){.con li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band ice"><div class="in">
-<h2>Eleven places where two pages can't both be right</h2>
-<p style="margin-top:16px">All eleven were read again on the venues' own pages. A visitor may only ever see one of the two. At Tempodrom and Waldbühne, the page you land on decides which number you call for a wheelchair ticket.</p>
-<ul class="con" id="con"></ul>
-</div></section>
+<section class="g">
+<h2 data-t>If you run a venue</h2>
+<p data-t>Take this text, change it to what is true at your place and put it where people buy tickets.</p>
+<div class="tpl" id="tpl"><h3 data-t>Before you buy</h3><dl>
+<dt data-t>Getting in with a wheelchair</dt><dd data-t>The entrance, hall and one toilet are step-free. The balcony is not.</dd>
+<dt data-t>Booking a wheelchair place</dt><dd data-t>Write to access@venue.example or call the number on this page. We reply within two working days. Your companion comes free.</dd>
+<dt data-t>Hearing</dt><dd data-t>We don't have an induction loop. Ask us about a place with a clear view of the stage.</dd>
+<dt data-t>Strobe, volume and quiet</dt><dd data-t>Each event page says if strobe lights are used. The upstairs foyer is quieter.</dd>
+<dt data-t>If the show moves</dt><dd data-t>Your ticket stays valid. If you can't make the new date, return it where you bought it by the date on the event page.</dd>
+<dt data-t>If the show is cancelled</dt><dd data-t>You get your money back from the place where you bought the ticket.</dd>
+<dt data-t>Bags and age</dt><dd data-t>Bags up to A4. Under 16 with an adult and a signed form.</dd>
+</dl></div>
+<p><button class="btn" type="button" id="copy" data-t>Copy the text</button></p>
+<div class="n"><p data-t>Behind this text are <a href="https://github.com/oguzhankalkar/before-the-doors/blob/main/docs/02-requirements.md" target="_blank" rel="noopener">six requirements</a>, each with the finding it comes from.</p></div>
+<div><p data-t>Then ask someone who has never seen your website:</p>
+<ol><li data-t>Can you find out how to book a wheelchair place in under a minute?</li><li data-t>Is it the same number or address on every page?</li><li data-t>Does the English page say everything the German one says?</li></ol></div>
+</section>
 
-<style>
-.pats{margin-top:34px;display:grid;gap:0}.pat{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:10px 48px;padding:24px 0;border-top:2px solid var(--ink)}.pat h3{font-size:clamp(23px,2.6vw,30px)}.pat p+p{margin-top:10px}
-@media(max-width:760px){.pat{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band"><div class="in">
-<h2>Why this happens</h2>
-<p style="margin-top:16px">The answers were read side by side to look for causes. These are readings of public pages, not of how the venues work inside. Talking to venues would confirm or sink them.</p>
-<div class="pats">
-<div class="pat"><h3>The place is described, the path isn't</h3><div><p>Columbiahalle, Huxleys, Festsaal Kreuzberg, Astra and Admiralspalast all mention a wheelchair platform, area or spaces. None says clearly how to get one.</p><p>The pages read like a list of what the building has. A visitor needs to know what to do next.</p></div></div>
-<div class="pat"><h3>The venue points to the organiser</h3><div><p>Columbiahalle, Tempodrom, Waldbühne and Parkbühne Wuhlheide send some or all wheelchair ticket questions to whoever is putting on the show. That is a different company each night. Uber Arena and Uber Eats Music Hall publish a contact for each show, but both lists have gaps.</p><p>It may be correct. But the visitor has to find out who that is, and start again for the next concert.</p></div></div>
-<div class="pat"><h3>The German page knows more</h3><div><p>Konzerthaus explains wheelchair booking on its German ticket page, but the English pages read don't. Columbiahalle's German FAQ mentions the platform ticket and the English one leaves it out. Festsaal's companion rule is missing in English.</p><p>Three times, the missing part was about access.</p></div></div>
-<div class="pat"><h3>Rules are written one show at a time</h3><div><p>Astra, Lido, Hole44, Frannz Club and Uber Arena explain what happens to tickets when a particular show moves. No page that says what always applies was found.</p><p>So the team writes the same sentence again and again, and the visitor can't plan with it.</p></div></div>
-<div class="pat"><h3>Kind of venue matters, but not as an excuse</h3><div><p>The two classical halls gave a clear answer to 18 of 30 questions. The seven clubs did so for 27 of the 98 that could be checked. One possible reason is that classical halls put on more of their own concerts.</p><p>Yet Gretchen, a club, has eight clear answers, one more than Velodrom or Columbiahalle. One plain contact page does most of that work.</p></div></div>
-</div></div></section>
+<section class="g" id="how">
+<h2 data-t>How this was made</h2>
+<p data-t>AI agents (Claude) read the websites, sorted the answers, drafted the texts and built this page. I chose the topic, set the limits and decide what goes online.</p>
+<div class="n"><p data-t>Something wrong or out of date? Write to <a href="mailto:kalkaroguzhan@gmail.com">kalkaroguzhan@gmail.com</a> and I'll fix it.</p><p data-t><a href="https://github.com/oguzhankalkar/before-the-doors/blob/main/data/answers.csv" target="_blank" rel="noopener">All answers with sources</a> and <a href="https://github.com/oguzhankalkar/before-the-doors/blob/main/docs/01-protocol.md" target="_blank" rel="noopener">the rules for sorting them</a></p></div>
+<p data-t>The agents got things wrong. 48 of their 300 first answers changed, 36 of them because the first answer had been too generous. For 269 answers, a second agent opened the page again.</p>
+<p data-t>Nine answers are missing because pages wouldn't open, seven at SO36 and two at Waldbühne. The 20 venues are a mix of clubs, halls, theatres, classical and open-air venues, not a random sample. And no one who goes to concerts has been interviewed yet. That comes next.</p>
+<p data-t>This is about what you can find on a website. It doesn't say how accessible a venue really is, or whether it follows the law.</p>
+</section>
+</article></main>
 
-<style>
-.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);margin-top:32px}.flow ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:s}
-.flow li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:0 0 22px;position:relative}
-.flow li::before{content:counter(s);width:44px;height:44px;border:2px solid var(--ink);border-radius:4px;display:grid;place-items:center;font-weight:800;background:var(--soft);z-index:1}
-.flow li:not(:last-child)::after{content:"";position:absolute;left:21px;top:44px;bottom:0;border-left:2px dashed var(--ink)}
-.flow .now li:nth-child(n+3)::before{background:var(--ink);color:var(--bg)}
-@media(max-width:700px){.flow{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" style="background:var(--soft)"><div class="in">
-<h2>One wheelchair ticket, two ways to get there</h2>
-<div class="flow">
-<div class="now"><h3>Today, at Tempodrom</h3><ol>
-<li><span>You use a wheelchair and want to go to a concert. Wheelchair tickets are sold separately.</span></li>
-<li><span>You open the access page. It gives a phone number starting 0421.</span></li>
-<li><span>You open the FAQ to be sure. It gives a different number, starting 01806.</span></li>
-<li><span>You can also contact the organiser, whose name is on the page for that show.</span></li>
-<li><span>You choose one of three and hope it's the right one.</span></li>
-</ol></div>
-<div><h3>What it could be</h3><ol>
-<li><span>You find the concert. The event page links to “Before you buy”.</span></li>
-<li><span>One page says what the wheelchair area is like, how to book it and what a companion pays.</span></li>
-<li><span>You write to one address. It is the same for every show, whoever organises it.</span></li>
-<li><span>The venue passes your request to that night's organiser. You don't have to know who it is.</span></li>
-</ol></div>
-</div>
-<p style="margin-top:10px">The second version moves one job from the visitor to the venue. That costs the venue time, and it is the first thing to test with a real team.</p>
-</div></section>
+<footer><div class="w"><div class="g">
+<p data-t>A project by Oguzhan Kalkar, Berlin. No venue commissioned or approved it. No cookies, no tracking. The page is hosted on GitHub Pages, and GitHub logs IP addresses for security.</p>
+<p data-t>Typefaces: Besley and Atkinson Hyperlegible Next, which was drawn for people with low vision. The pen strokes come from <a href="https://github.com/rough-stuff/rough-notation" target="_blank" rel="noopener">Rough Notation</a>, and the design was checked with <a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener">Impeccable</a>.</p>
+</div></div></footer>
 
-<style>
-.model{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
-.sheet{border:2px solid var(--ink);border-radius:6px;padding:clamp(20px,3vw,34px)}
-.sheet h3{font-size:28px;margin-bottom:6px}.sheet dt{font-weight:700;margin-top:16px}.sheet dd{margin:2px 0 0}
-.why{margin-top:22px;display:grid;gap:14px;padding:0;list-style:none}.why b{display:block}
-button{font:inherit;font-weight:700;min-height:48px;padding:10px 20px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer;margin-top:22px}
-@media(max-width:800px){.model{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band"><div class="in model">
-<div><h2>A page a venue could copy</h2>
-<ul class="why">
-<li><b>One contact, everywhere.</b>The same number and email on every page, right beside the description of the place.</li>
-<li><b>“No” is an answer.</b>Saying there is no hearing loop saves someone a wasted evening.</li>
-<li><b>Rules for every show.</b>A moved date shouldn't need its own announcement to be understood.</li>
-<li><b>English says what German says.</b>Same rules, same companion ticket, same day.</li>
-<li><b>One owner.</b>Someone on the team keeps the page, so two pages can't drift apart.</li>
-</ul></div>
-<div class="sheet"><div id="tpl"><h3>Before you buy</h3><p>Draft text. Change it to what is true in your venue.</p><dl>
-<dt>Getting in with a wheelchair</dt><dd>The entrance, hall and one toilet are step-free. The balcony is not.</dd>
-<dt>Booking a wheelchair place</dt><dd>Write to access@venue.example or call the number on this page. We reply within two working days. Your companion comes free.</dd>
-<dt>Hearing</dt><dd>We don't have an induction loop. Ask us about a place with a clear view of the stage.</dd>
-<dt>Strobe, volume and quiet</dt><dd>Each event page says if strobe lights are used. The upstairs foyer is quieter.</dd>
-<dt>If the show moves</dt><dd>Your ticket stays valid. If you can't make the new date, return it where you bought it by the date on the event page.</dd>
-<dt>If the show is cancelled</dt><dd>You get your money back from the place where you bought the ticket.</dd>
-<dt>Bags and age</dt><dd>Bags up to A4. Under 16 with an adult and a signed form.</dd>
-</dl></div><button id="copy" type="button">Copy the text</button></div>
-</div></section>
-
-<style>
-.req{width:100%;border-collapse:collapse;margin-top:28px}.req th,.req td{text-align:start;vertical-align:top;padding:16px 18px 16px 0;border-top:2px solid var(--dark)}.req th{font-weight:700}.req tbody td:first-child{font-weight:700;width:27%}.req td:last-child{width:19%}
-@media(max-width:700px){.req thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.req tr{display:block;border-top:2px solid var(--dark);padding:16px 0}.req td{display:block;width:auto!important;border:0;padding:0 0 8px}}
-</style>
-<section class="band lilac"><div class="in">
-<h2>Six things the page has to do</h2>
-<p style="margin-top:16px">Draft requirements. Each one comes from a finding and can be tested by someone who has never seen the site.</p>
-<table class="req"><thead><tr><th scope="col">A visitor needs to</th><th scope="col">It's done when</th><th scope="col">Clear today</th></tr></thead><tbody>
-<tr><td>Book a wheelchair place without guessing whom to call</td><td>One number or email stands next to the description of the wheelchair area and is the same on every page of the site.</td><td>6 of 20 venues</td></tr>
-<tr><td>Know what hearing support there is, including none</td><td>The page names the support in each room, or says there isn't any.</td><td>5 of 18 checked</td></tr>
-<tr><td>Be warned about strobe, noise and crowds before paying</td><td>The event page says if strobe is used. The venue page says if there is a quiet place.</td><td>3 of 18 checked, for sensory bags or sunflower lanyards</td></tr>
-<tr><td>Know if a ticket still counts when the show moves</td><td>One general rule covers a new date, a new venue and “I can't come”.</td><td>6 of 19 checked</td></tr>
-<tr><td>Read the same rules in English</td><td>Every access and entry rule on the German page is also on the English one.</td><td>8 of 20 venues</td></tr>
-<tr><td>Ask a person something the page doesn't cover</td><td>An email address is offered for access questions, with a usual reply time.</td><td>8 of 20 venues</td></tr>
-</tbody></table>
-</div></section>
-
-<style>
-.ai{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:32px}.ai strong{display:block;font-size:clamp(52px,6vw,80px);font-stretch:62%;font-weight:900;line-height:.95}.ai p{margin-top:6px}
-@media(max-width:760px){.ai{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band"><div class="in">
-<h2>How wrong were the AI agents?</h2>
-<p style="margin-top:16px">Agents read the pages, so their mistakes are part of the result. Every first answer was kept and compared with the final one.</p>
-<div class="ai">
-<div><strong>47</strong><b>of 300 first answers changed</b><p>About one in six. Second agents changed 38 answers. Later review changed 13, by one agent told only to find faults and by reading pages in a browser.</p></div>
-<div><strong>35</strong><b>of the 47 were too generous</b><p>The first agents tended to accept a hint as an answer. Twelve were too strict, seven of them because a page had been missed.</p></div>
-<div><strong>22</strong><b>came from two vague questions</b><p>Privacy and sensory load caused almost half of all changes. The questions were unclear, not only the reading. Next time those rules get written first.</p></div>
-</div>
-<p style="margin-top:28px">The last review also removed two contradictions that weren't real, and sent the first version of the page's headline back because it could be misread.</p>
-</div></section>
-
-<style>
-#how{background:var(--soft)}.how{columns:2 420px;column-gap:56px;margin-top:28px}.how div{break-inside:avoid;padding-bottom:22px}.how h3{margin-bottom:6px}
-footer{font-size:15px}
-</style>
-<section class="band" id="how"><div class="in">
-<h2>How this was done, and what it can't tell you</h2>
-<div class="how">
-<div><h3>20 venues, 15 questions, 300 answers</h3><p>Only the venue's own website counts: visitor pages, house rules, one event and the privacy notice. A clear “no” counts as an answer. “Partly” means you would still have to ask.</p></div>
-<div><h3>How the venues were picked</h3><p>To mix halls, clubs, theatres, classical and open-air venues. It is not a random sample and doesn't stand for all of Berlin.</p></div>
-<div><h3>Who read what</h3><p>Second agents opened the page again for 269 of the 300 answers. The rest were settled by a scoring rule or couldn't be opened. The eleven contradictions were also read directly from the venues' pages.</p></div>
-<div><h3>“Not found” is not “doesn't exist”</h3><p>It means the pages that were read didn't say it. Agents work from summaries and sometimes from stored copies a few days old, so something may have been missed.</p></div>
-<div><h3>What couldn't be read</h3><p>Seven answers for SO36 and two for Waldbühne. Where a count says “checked”, they are left out. Frannz Club's long programme page was only read in parts.</p></div>
-<div><h3>What is still missing</h3><p>People. The next round adds conversations with concertgoers, including some with access needs, and venues checked by hand.</p></div>
-<div><h3>What it doesn't judge</h3><p>This is about what a visitor can find, not about whether a venue follows the law.</p></div>
-</div></div></section>
-</main>
-<footer class="band ice"><div class="in"><p><b>Before the doors</b> is an independent project by Oguzhan Kalkar, Berlin. If you run one of these venues and something is wrong or has changed, write to <a href="mailto:kalkaroguzhan@gmail.com">kalkaroguzhan@gmail.com</a> and I'll correct it.</p>
-<p style="margin-top:14px">This page uses no cookies and no tracking. It is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. <a href="https://github.com/oguzhankalkar/before-the-doors" target="_blank" rel="noopener">Data and method on GitHub</a></p></div></footer>
-
+<script src="rough-notation.js"></script>
 <script>
 {
 // To add a language: put its file in i18n/ and add a line here. Missing texts fall back to English.
-const LANGS=[["en","English"],["de","Deutsch"]];
-const Q={A1:"Can a wheelchair user get in?",A2:"Is there an accessible toilet?",A3:"How do I book a wheelchair place?",A4:"Can my companion come free or cheaper?",A5:"Is there anything for deaf or hard of hearing visitors?",A6:"Is there anything for blind or low-vision visitors?",A7:"Is there anything on strobe, noise or a quiet place?",A8:"Can I write to someone about access?",T1:"Who is behind the show or its tickets?",T2:"Do I get my money back if the show is cancelled?",T3:"Is my ticket still good if the show moves?",R1:"Can I bring a bag?",R2:"Is there an age limit?",L1:"Is this information in English?",P1:"Does the privacy notice name everyone who gets my data?"};
-const G=[["yes","Clear answer"],["partly","Partly"],["not_found","Not found"],["could_not_check","Couldn't check"]];
-const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e},$=i=>document.getElementById(i);
-const json=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()});
-const dict={en:{}};let lang='en',data=null,failed=false;
-const t=(s,v={})=>(dict[lang][s]||s).replace(/\{(\w)\}/g,(m,k)=>k in v?v[k]:m);
+const LANGS=[["en","Read in English"],["de","Auf Deutsch lesen"]];
+const Q={T1:"Who is behind the show or its tickets?",A1:"Can a wheelchair user get in?",A2:"Is there an accessible toilet?",A3:"How do I book a wheelchair place?",A4:"Can my companion come free or cheaper?",A8:"Can I write to someone about access?",A5:"Is there anything for deaf or hard of hearing visitors?",A6:"Is there anything for blind or low-vision visitors?",A7:"Is there anything on strobe, noise or a quiet place?",T2:"Do I get my money back if the show is cancelled?",T3:"Is my ticket still good if the show moves?",R1:"Can I bring a bag?",R2:"Is there an age limit?",L1:"Is this information in English?",P1:"Does the privacy notice name everyone who gets my data?"};
+const ORDER=["A1","A2","A3","A4","A8","A5","A6","A7","T1","T2","T3","R1","R2","L1","P1"];
+const WORD={yes:"Clear",partly:"Partly",not_found:"Not found",could_not_check:"Couldn't open"};
+const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const norm=s=>s.replace(/\s+/g,' ').trim(),dict={en:{}};let lang='en',A=null,C=null,mode='q',failed=false;const open=new Set();
+const t=s=>dict[lang][s]||s;
+const fixed=[...document.querySelectorAll('[data-t]')].map(e=>[e,norm(e.innerHTML)]),pic=document.querySelector('[data-alt]'),alt=pic.alt;
 
-// Fixed texts: remember the English once, then swap.
-const fixed=[],W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-while(W.nextNode()){const n=W.currentNode,k=n.data.replace(/\s+/g,' ').trim();if(k&&!n.parentElement.closest('script,style,noscript'))fixed.push([n,k,/^\s/.test(n.data)?' ':'',/\s$/.test(n.data)?' ':''])}
-const labels=[...document.querySelectorAll('[aria-label]:not(#lang)')].map(e=>[e,e.getAttribute('aria-label')]);
+const src=(u,name)=>{const a=el('a',{href:u,target:'_blank',rel:'noopener',textContent:t('Source')});a.setAttribute('aria-label',`${t('Source')}: ${name} (${t('opens in a new tab')})`);return a};
+const ARROW='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 1.5 8.5 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
-const link=(u,s,l)=>{const a=el('a',{textContent:t(s)});if(/^https:\/\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener'}a.setAttribute('aria-label',`${t(s)}: ${l} (${t('opens in a new tab')})`);return a};
-const cnt=(R,k)=>R.filter(r=>r.a===k).length;
-const groups=(R,name)=>G.map(([k,s])=>{const S=R.filter(r=>r.a===k);if(!S.length)return'';return el('section',{className:'grp'},el('h3',{},el('span',{textContent:S.length}),t(s)),el('ul',{},...S.map(r=>el('li',{},el('b',{textContent:name(r)}),el('span',{textContent:t(r.n)}),link(r.u,'See the page',name(r))))))});
-const showQ=()=>{const R=data.A.filter(r=>r.q===$('q').value).sort((a,b)=>a.v.localeCompare(b.v,'de')),m=R.length-cnt(R,'could_not_check');
-  $('sum').textContent=t(m<20?'{n} of {m} venues that could be checked give a clear answer.':'{n} of {m} venues give a clear answer.',{n:cnt(R,'yes'),m});$('out').replaceChildren(...groups(R,r=>r.v))};
-const showV=()=>{const v=$('ven').value,R=data.A.filter(r=>r.v===v);
-  $('vsum').textContent=t('{v}: {n} clear answers out of {m} checked.',{v,n:cnt(R,'yes'),m:15-cnt(R,'could_not_check')});$('vout').replaceChildren(...groups(R,r=>t(Q[r.q])))};
-const draw=()=>{
-  if(failed)$('sum').textContent=t("The answers didn't load. Reload the page to try again.");
-  if(!data)return;
-  const{A,C,V}=data,yes=(v,q)=>A.find(r=>r.v===v&&r.q===q).a==='yes',q=$('q').value||'A3',v=$('ven').value||'Heimathafen Neukölln';
-  for(const[i,k]of[['r1','A1'],['r2','A3']])$(i).replaceChildren(...V.map(x=>el('div',{className:'stub'+(yes(x,k)?' on':''),title:x})));
-  $('bars').replaceChildren(...Object.keys(Q).map(k=>[k,A.filter(r=>r.q===k)]).sort((a,b)=>cnt(b[1],'yes')-cnt(a[1],'yes')||cnt(b[1],'partly')-cnt(a[1],'partly')).map(([k,R])=>{const N=G.map(g=>cnt(R,g[0])),bar=el('i',{},...N.map((n,i)=>{const u=el('u',{className:'u'+(i+1)});u.style.width=n/20*100+'%';return u}));bar.setAttribute('role','img');bar.setAttribute('aria-label',G.map((g,i)=>`${t(g[1])}: ${N[i]}`).join(', '));return el('div',{className:'b'},el('span',{textContent:t(Q[k])}),bar,el('b',{textContent:N[0]}))}));
-  $('q').replaceChildren(...Object.keys(Q).map(k=>el('option',{value:k,textContent:t(Q[k])})));$('q').value=q;
-  $('ven').replaceChildren(...[...V].sort((a,b)=>a.localeCompare(b,'de')).map(x=>el('option',{value:x,textContent:x})));$('ven').value=v;
-  showQ();showV();
-  $('con').replaceChildren(...C.map(c=>el('li',{},el('h3',{},c.v,el('span',{textContent:t(c.t)})),el('p',{},t(c.s1),el('br'),link(c.u1,'First page',`${c.v}, ${t(c.t)}`)),el('p',{},t(c.s2),el('br'),link(c.u2,'Second page',`${c.v}, ${t(c.t)}`)))));
-};
-const setLang=async(l,keep)=>{
-  if(!dict[l])try{dict[l]=await json(`i18n/${l}.json`)}catch{return}
-  lang=l;document.documentElement.lang=l;
-  for(const[n,k,a,b]of fixed)n.data=a+t(k)+b;
-  for(const[e,k]of labels)e.setAttribute('aria-label',t(k));
-  for(const b of $('lang').children)b.setAttribute('aria-pressed',b.lang===l);
-  if(keep)try{localStorage.setItem('btd-lang',l)}catch{}
-  draw();
-};
-$('lang').append(...LANGS.map(([l,n])=>{const b=el('button',{type:'button',lang:l,textContent:n});b.setAttribute('aria-pressed',l==='en');b.onclick=()=>setLang(l,true);return b}));
-const known=l=>LANGS.some(x=>x[0]===l)&&l;
-const fromHash=()=>known(location.hash.slice(1));
-let saved='';try{saved=localStorage.getItem('btd-lang')||''}catch{}
-setLang(fromHash()||known(saved)||known((navigator.language||'').slice(0,2))||'en');
-addEventListener('hashchange',()=>{if(fromHash())setLang(fromHash())});
-$('q').onchange=showQ;$('ven').onchange=showV;
-Promise.all([json('answers.json'),json('conflicts.json')]).then(([A,C])=>{
-  const V=[...new Set(A.map(r=>r.v))],y=(v,q)=>A.find(r=>r.v===v&&r.q===q).a==='yes',rank=v=>(y(v,'A1')?0:2)+(y(v,'A1')===y(v,'A3')?0:1);
-  V.sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b,'de'));data={A,C,V};draw();
-}).catch(()=>{failed=true;draw()});
-// Motion on scroll. Everything is visible without it, and it stays off for people who prefer less motion.
-{
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
-const seen=(e,f,o={threshold:.35})=>{const io=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting)){io.disconnect();f()}},o);io.observe(e)};
-if(!calm){
-  // Ticket stubs are filled one by one
-  for(const id of['r1','r2']){const L=$(id);L.classList.add('wait');seen(L,async()=>{for(let i=0;!data&&!failed&&i<50;i++)await wait(100);[...L.children].forEach((c,i)=>c.style.transitionDelay=i*55+'ms');L.offsetWidth;L.classList.remove('wait')})}
-  // Bars grow, big numbers count up
-  $('bars').classList.add('wait');seen($('bars'),async()=>{for(let i=0;!data&&!failed&&i<50;i++)await wait(100);[...$('bars').children].forEach((b,i)=>b.querySelectorAll('u').forEach(u=>u.style.transitionDelay=i*60+'ms'));$('bars').offsetWidth;$('bars').classList.remove('wait')},{threshold:.12});
-  for(const e of document.querySelectorAll('.f strong,.ai strong')){const n=e.firstChild,to=+n.data;if(to>1)seen(e,()=>{const t0=performance.now(),step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/900));n.data=Math.round(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)},{threshold:.6})}
-  // Steps of the two processes pop up in order
-  for(const ol of document.querySelectorAll('.flow ol')){const S=[...ol.children];S.forEach(x=>x.classList.add('wait'));seen(ol,()=>S.forEach((x,i)=>setTimeout(()=>x.classList.remove('wait'),i*230)),{threshold:.2})}
-}
-// One small question, once, after the first screen. It leaves by itself further down.
-const g=$('guess');let done=false;const shut=()=>{done=true;g.hidden=true};
-$('gmini').append(...Array.from({length:20},(_,i)=>el('i',{className:i<3?'on':i>17?'na':''})));
-seen(document.querySelector('.finds'),()=>{if(!done)g.hidden=false},{threshold:.15});
-seen($('bars'),()=>{if($('gin').hidden)shut()},{threshold:.5});seen($('compare'),shut,{threshold:.05});
-$('gx').onclick=shut;addEventListener('keydown',e=>{if(e.key==='Escape'&&!g.hidden)shut()});
-$('gopt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const ok=b.textContent==='3';$('gok').hidden=!ok;$('gno').hidden=ok;$('gopt').hidden=true;$('gin').hidden=false};
-$('gsee').onclick=()=>{$('q').value='A7';showQ();shut();$('compare').scrollIntoView({behavior:calm?'auto':'smooth'});$('q').focus({preventScroll:true})};
-}
-$('copy').onclick=async e=>{let m='Copied';try{await navigator.clipboard.writeText($('tpl').innerText)}catch{m='Select the text above to copy it'}e.target.textContent=t(m);setTimeout(()=>e.target.textContent=t('Copy the text'),2500)};
+const drawTable=()=>{
+  if(failed){$('t').replaceChildren(el('caption',{textContent:t("The answers didn't load. Reload the page to try again.")}));return}
+  if(!A)return;
+  const byQ=mode==='q',cols=['yes','partly','not_found'];
+  const keys=byQ?ORDER:[...new Set(A.map(r=>r.v))].sort((a,b)=>a.localeCompare(b,'de'));
+  const head=el('tr',{},el('th',{scope:'col',textContent:t(byQ?'Question':'Venue')}));
+  if(byQ)cols.forEach(c=>head.append(el('th',{scope:'col',className:'c',textContent:t(WORD[c])})));
+  const body=el('tbody');
+  keys.forEach((k,i)=>{
+    const R=A.filter(r=>(byQ?r.q:r.v)===k),id='x'+mode+i,on=open.has(k);
+    byQ?R.sort((a,b)=>a.v.localeCompare(b.v,'de')):R.sort((a,b)=>ORDER.indexOf(a.q)-ORDER.indexOf(b.q));
+    const b=el('button',{type:'button',innerHTML:ARROW},el('span',{textContent:byQ?t(Q[k]):k}));
+    const row=el('tr',{className:on?'open':''},el('th',{scope:'row'},b));
+    if(byQ)cols.forEach(c=>row.append(el('td',{className:'c',textContent:R.filter(r=>r.a===c).length})));
+    const more=el('tr',{id,hidden:!on},el('td',{colSpan:byQ?4:1},el('ul',{className:'a'},...R.map(r=>{const n=byQ?r.v:t(Q[r.q]);return el('li',{},el('b',{textContent:n}),el('span',{},el('i',{textContent:t(WORD[r.a])+'. '}),t(r.n)+' ',src(r.u,n)))}))));
+    b.setAttribute('aria-expanded',on);b.setAttribute('aria-controls',id);
+    b.onclick=()=>{const o=more.hidden;more.hidden=!o;row.className=o?'open':'';b.setAttribute('aria-expanded',o);o?open.add(k):open.delete(k);drawRibbon()};
+    body.append(row,more)});
+  $('t').replaceChildren(el('thead',{},head),body)};
+const drawConflicts=()=>{if(!C)return;
+  const cell=(s,u,n)=>el('td',{},t(s)+' ',src(u,n));
+  $('c').replaceChildren(el('thead',{},el('tr',{},...['Venue','One page says','Another page says'].map(h=>el('th',{scope:'col',textContent:t(h)})))),
+    el('tbody',{},...C.map(c=>el('tr',{},el('th',{scope:'row'},el('b',{textContent:c.v}),t(c.t)),cell(c.s1,c.u1,c.v+', 1'),cell(c.s2,c.u2,c.v+', 2')))))};
+document.querySelectorAll('#by button').forEach(b=>b.onclick=()=>{mode=b.dataset.k;open.clear();document.querySelectorAll('#by button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawTable()});
+
+// Pen strokes: each one is drawn once, when its line is on screen.
+let pens=[],seen=new Set();
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+const probe=document.body.appendChild(el('i',{hidden:true}));
+const colour=n=>{probe.style.color=`var(--${n})`;return getComputedStyle(probe).color};
+const look=new IntersectionObserver(E=>E.forEach(e=>{if(e.isIntersecting){look.unobserve(e.target);e.target._pen.show();seen.add(e.target._i)}}),{rootMargin:'0px 0px -18% 0px'});
+const drawPens=()=>{pens.forEach(p=>p.remove());look.disconnect();pens=[];
+  if(!window.RoughNotation)return;
+  document.querySelectorAll('[data-r]').forEach((e,i)=>{const[type,c]=e.dataset.r.split(' ');
+    const p=RoughNotation.annotate(e,{type,color:colour(c),strokeWidth:type==='highlight'?1:2.5,padding:type==='circle'?[3,7]:type==='underline'?1:2,iterations:type==='circle'?2:type==='highlight'?1:2,multiline:true,animate:!still.matches&&!seen.has(i),animationDuration:type==='highlight'?1100:700});
+    e._pen=p;e._i=i;pens.push(p);seen.has(i)||still.matches?p.show():look.observe(e)})};
+
+// Streamers that fall out of the photo and unroll as you scroll.
+const BIG=[['M118 -30 C122 130 60 200 74 330 S140 520 112 690 60 840 84 1010 128 1190 98 1320 58 1400 74 1440 106 1450 104 1425','--yellow',5],['M60 -30 C52 90 128 170 116 300 S48 440 66 590 118 720 100 860','--red',3.5],['M142 -30 C140 60 96 120 104 230 S146 360 130 470','--blue',3]];
+const SMALL=[['M100 -30 C130 160 30 380 70 620 S130 1000 80 1420','--yellow',4],['M50 -30 C30 200 120 420 96 760','--red',3]];
+let paths=[];
+const drawRibbon=()=>{const s=$('ribbon'),r=s.getBoundingClientRect(),done=still.matches?1:Math.min(1,Math.max(.09,(innerHeight*.72-r.top)/r.height));paths.forEach(p=>p.style.strokeDashoffset=1-done)};
+const setRibbon=()=>{const S=innerWidth<=900?SMALL:BIG;$('ribbon').innerHTML=S.map(([d,c,w])=>`<path d="${d}" pathLength="1" stroke-dasharray="1 2" style="stroke:var(${c});stroke-width:${w}px" vector-effect="non-scaling-stroke"/>`).join('');paths=[...$('ribbon').children];$('ribbon').style.top=document.querySelector('figure img').getBoundingClientRect().bottom-document.querySelector('article').getBoundingClientRect().top+'px';
+  $('ribbon').style.height=innerWidth<=900?document.querySelector('#start p').getBoundingClientRect().bottom-document.querySelector('figure img').getBoundingClientRect().bottom-6+'px':'';drawRibbon()};
+let tick;addEventListener('scroll',()=>{tick||=requestAnimationFrame(()=>{tick=0;drawRibbon()})},{passive:true});
+let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=innerWidth;setRibbon()}});
+
+const show=async(l,save)=>{
+  if(!dict[l])try{dict[l]=await fetch(`i18n/${l}.json`).then(r=>{if(!r.ok)throw 0;return r.json()})}catch{l='en'}
+  lang=l;document.documentElement.lang=l;pens.forEach(p=>p.remove());pens=[];
+  fixed.forEach(([e,k])=>e.innerHTML=t(k));pic.alt=t(alt);
+  const[o,label]=LANGS[(LANGS.findIndex(x=>x[0]===l)+1)%LANGS.length];$('lang').textContent=label;$('lang').lang=o;$('lang').onclick=()=>show(o,true);
+  if(save){try{localStorage.setItem('btd-lang',l)}catch{}history.replaceState(null,'',l==='en'?location.pathname:'#'+l)}
+  drawTable();drawConflicts();setRibbon();drawPens()};
+$('copy').onclick=async()=>{const x=$('tpl').innerText;let ok=true;try{await navigator.clipboard.writeText(x)}catch{const r=document.createRange();r.selectNodeContents($('tpl'));getSelection().removeAllRanges();getSelection().addRange(r);ok=document.execCommand('copy')}
+  $('copy').textContent=t(ok?'Copied':'Select the text and copy it');setTimeout(()=>$('copy').textContent=t('Copy the text'),2500)};
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',drawPens);
+
+const has=l=>LANGS.some(x=>x[0]===l);let first=location.hash.slice(1);
+if(!has(first))try{first=localStorage.getItem('btd-lang')}catch{}
+if(!has(first))first=(navigator.language||'en').slice(0,2);if(!has(first))first='en';
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([get('answers.json'),get('conflicts.json')]).then(([a,c])=>{A=a;C=c}).catch(()=>failed=true).then(()=>show(first));
+document.fonts.ready.then(()=>setTimeout(()=>{if(pens.length){setRibbon();drawPens()}},50));
 }
 </script>
 </body>

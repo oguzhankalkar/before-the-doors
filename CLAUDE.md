@@ -11,7 +11,7 @@ Portfolio project by Oguzhan Kalkar. Question: before buying a ticket, can someo
 2. "Not found" means we looked and did not find it. It never means "the venue doesn't have it".
 3. Never log in, type personal data, start a payment or contact a venue. Only Ogi contacts people.
 4. Never call a venue illegal or non-compliant. We report what a visitor can find, not legal conclusions.
-5. Every venue is judged by the same rulings. Use only public pages, never knowledge from a job.
+5. Every venue is judged by the same rulings, and only by what its public pages say.
 6. AI use is disclosed in the published method.
 
 ## Agents

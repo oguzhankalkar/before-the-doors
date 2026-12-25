@@ -9,6 +9,7 @@ types = {r['venue']: r['type'] for r in read('data/venues.csv')}
 second = {(r['venue'], r['question']) for r in read('data/check/round2.csv')}
 decide = {(r['venue'], r['question']): r for r in read('data/decisions.csv')}
 assert len(rows) == len(raw) == 300 and set(types) == {v for v, _ in raw}
+later = {('Uber Arena', 'A3'), ('Uber Eats Music Hall', 'A3')}  # read again on 25 December
 checker = sum(r['old_answer'] != r['new_answer'] for r in rows); review = 0
 for r in rows:
     k = r['venue'], r['question']; r['first'] = raw[k]; r['reread'] = r['how'] == 'retested' or k in second
@@ -21,7 +22,7 @@ conf = [c for b in ('AB','CD','EF','G') for c in read(f'data/check/conflicts_{b}
 def write(p, head, body):
     with open(p, 'w', newline='') as f: w = csv.writer(f, quoting=csv.QUOTE_ALL); w.writerow(head); w.writerows(body)
 write('data/answers.csv', ['venue','type','question','answer','first_answer','reread_by_second_agent','url','note','checked_on'],
-      [[r['venue'], types[r['venue']], r['question'], r['new_answer'], r['first'], 'yes' if r['reread'] else 'no', r['url'], r['note'], '2026-12-24'] for r in rows])
+      [[r['venue'], types[r['venue']], r['question'], r['new_answer'], r['first'], 'yes' if r['reread'] else 'no', r['url'], r['note'], '2026-12-25' if (r['venue'], r['question']) in later else '2026-12-24'] for r in rows])
 write('data/conflicts.csv', ['venue','topic','url_1','says_1','url_2','says_2'], [[c[k] for k in ('venue','topic','url_1','says_1','url_2','says_2')] for c in conf])
 os.makedirs('site', exist_ok=True)
 json.dump([dict(v=r['venue'], q=r['question'], a=r['new_answer'], u=r['url'], n=r['note']) for r in rows], open('site/answers.json','w'), ensure_ascii=False, indent=0)

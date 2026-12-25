@@ -1,9 +1,9 @@
 # Findings, round one
 
-24 December 2026. 20 venues, 15 questions, 300 answers: 121 clear, 76 partly, 94 not found, 9 not checkable. Every count comes from `analyse.py`.
+24 December 2026, corrected on 25 December. 20 venues, 15 questions, 300 answers: 120 clear, 77 partly, 94 not found, 9 not checkable. Every count comes from `analyse.py`.
 
 ## 1. Entry is described more often than booking
-Fourteen venues clearly describe step-free or barrier-free entry. Six clearly say how to book a wheelchair place. SO36, Heimathafen Neukölln and Uber Arena do both.
+Fourteen venues clearly describe step-free or barrier-free entry. Five clearly say how to book a wheelchair place. SO36 and Heimathafen Neukölln do both.
 
 **What it means:** a visitor learns that the building works for them and then has to find out alone how to get a ticket.
 
@@ -34,7 +34,7 @@ None of the 19 that could be read names every outside company or partner it ment
 | Kind | Venues | Clear answers |
 |---|---|---|
 | Classical | 2 | 18 of 30 |
-| Arena | 2 | 17 of 30 |
+| Arena | 2 | 16 of 30 |
 | Hall | 5 | 36 of 75 |
 | Open air | 2 | 12 of 28 checked |
 | Theatre | 2 | 11 of 30 |

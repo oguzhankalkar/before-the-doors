@@ -10,20 +10,20 @@
 ## Result
 | Measure | Value |
 |---|---|
-| First answers that differ from the final ones | 47 of 300 (16%) |
+| First answers that differ from the final ones | 48 of 300 (16%) |
 | Changed by checkers | 38 |
-| Changed in later review | 13 (some answers changed twice) |
-| First answer too generous | 35 of 47 |
-| First answer too strict | 12 of 47 |
+| Changed in later review | 14 (some answers changed twice) |
+| First answer too generous | 36 of 48 |
+| First answer too strict | 12 of 48 |
 | Answers reopened by a second agent | 269 of 300 |
 
 ## What went wrong
-- **Vague questions cost more than bad reading.** P1 (privacy) and A7 (sensory) account for 22 of the 47 changes. Rulings 3 and 8 came after the audit; they should have come before it.
-- **Hints were taken as answers.** 25 answers went from yes to partly.
+- **Vague questions cost more than bad reading.** P1 (privacy) and A7 (sensory) account for 22 of the 48 changes. Rulings 3 and 8 came after the audit; they should have come before it.
+- **Hints were taken as answers.** 26 answers went from yes to partly.
 - **English pages were trusted too much.** The booking rules at Konzerthaus and Columbiahalle were only on German pages.
 - **The headline could be misread.** "Twelve say you can get in, six say how to book" sounded as if the six were among the twelve. Three were.
 - **Two contradictions weren't.** Pages that leave something out were treated as pages that disagree. Ruling 13 fixes that.
-
+- **One checker used a rule nobody had written down.** Both Uber venues publish a contact list by show with gaps. One was scored yes because most shows were on it, the other partly because most were missing. Both lists were compared with the venues' calendars on 25 December, and ruling 14 now makes both partly.
 - **Stored copies went out of date.** Both agents read an English access page at Uber Arena that no longer exists on the live site. Opening it in a browser showed that. The added venues were not in the doubt review.
 
 ## Changes for round two

@@ -49,3 +49,6 @@ Written after the auditors flagged borderline cases, and applied to every venue 
 11. A3: an invitation to write ahead without an address next to it is partly, as in ruling 6.
 12. T3: "tickets usually stay valid" is a general rule and counts as yes.
 13. Two pages contradict each other only if both statements can't be true at once. A page that leaves something out is not a contradiction.
+
+### Added after the source check on 25 December 2026
+14. A3: a list of contacts by show is partly as soon as upcoming shows are missing from it, however many it covers. Visitors to a missing show would still have to ask. Checked at Uber Arena (at least 14 missing, home games and cancelled shows not counted) and Uber Eats Music Hall (more than 40 missing).

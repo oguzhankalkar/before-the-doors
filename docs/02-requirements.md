@@ -4,7 +4,7 @@ Each requirement comes from a finding in round one. Counts are venues with a cle
 
 | # | As a visitor | I need | Done when | From |
 |---|---|---|---|---|
-| 1 | using a wheelchair | to book my place without guessing whom to call | one phone number or email, the same on every page of the site, stands next to the description of the wheelchair area | A3: 6 |
+| 1 | using a wheelchair | to book my place without guessing whom to call | one phone number or email, the same on every page of the site, stands next to the description of the wheelchair area | A3: 5 |
 | 2 | who is deaf or hard of hearing | to know what support there is, including none | the page names the support in each room, or says there is none | A5: 5 of 18 checked |
 | 3 | sensitive to strobe, noise or crowds | a warning before I pay | the event page says whether strobe is used, and the venue page says whether there is a quiet place | A7: 3 of 18 checked, sensory bags or sunflower lanyards |
 | 4 | with a ticket for a moved show | to know if my ticket still counts | one general rule covers new date, new venue and "I can't come" | T3: 6 of 19 checked |
